@@ -1,0 +1,501 @@
+review_id,product_category,review_text,rating,is_fake,account_age_days,total_reviews,reviews_per_day,days_since_last_review,verified_purchase,helpful_votes,same_ip_flag,review_length,word_count,exclamation_count,question_count,caps_count,caps_ratio
+0,Laptop,I've been using the Laptop for 75 days. Battery lasts about 7 hours which is decent. Build quality feels acceptable.,4,0,789,41,0.051964512040557666,8,1,22,0,116,20,0,0,4,0.03418803418803419
+1,Book,Been 16 days since purchase. The Book is comfortable but heavy. Would recommend for students.,4,0,1499,180,0.12008005336891261,7,1,10,0,93,15,0,0,4,0.0425531914893617
+2,Watch,"Compared to my old Watch, this one is similar. The price was $440, which seems fair.",5,0,977,164,0.16786079836233367,28,1,8,0,84,16,0,0,3,0.03529411764705882
+3,Laptop,I've been using the Laptop for 33 days. Battery lasts about 6 hours which is decent. Build quality feels plastic-y.,5,0,1139,170,0.14925373134328357,15,0,48,0,115,20,0,0,4,0.034482758620689655
+4,Movie,I've been using the Movie for 158 days. Battery lasts about 9 hours which is could be better. Build quality feels solid.,4,0,1159,130,0.11216566005176877,10,1,4,0,120,22,0,0,4,0.03305785123966942
+5,Book,I bought this for gift. It works well but I wish it had more colors. Customer service was knowledgeable.,4,0,941,134,0.14240170031880978,58,1,43,0,104,19,0,0,4,0.0380952380952381
+6,Laptop,I've been using the Laptop for 108 days. Battery lasts about 9 hours which is good. Build quality feels acceptable.,5,0,220,57,0.2590909090909091,27,0,24,0,115,20,0,0,4,0.034482758620689655
+7,Hotel,Been 113 days since purchase. The Hotel is comfortable but expensive. Would recommend for professionals.,4,0,1295,159,0.12277992277992278,36,1,16,0,104,15,0,0,4,0.0380952380952381
+8,Shoes,I bought this for work. It works decently but I wish it had more colors. Customer service was knowledgeable.,5,0,312,49,0.15705128205128205,19,0,6,0,108,19,0,0,4,0.03669724770642202
+9,Headphones,Been 77 days since purchase. The Headphones is comfortable but expensive. Would recommend for casual users.,5,0,405,154,0.3802469135802469,5,1,37,0,107,16,0,0,4,0.037037037037037035
+10,Restaurant,"Compared to my old Restaurant, this one is a bit faster. The price was $419, which seems worth it.",5,0,555,66,0.11891891891891893,55,1,22,0,98,19,0,0,3,0.030303030303030304
+11,Watch,I bought this for work. It works well but I wish it had waterproofing. Customer service was slow.,2,0,993,15,0.015105740181268883,36,1,34,0,97,18,0,0,4,0.04081632653061224
+12,Watch,Decent Watch for $361. Not perfect - weight and warranty - but gets the job done.,5,0,1342,182,0.13561847988077497,23,1,28,0,81,16,0,0,3,0.036585365853658534
+13,Movie,Upgraded from competitor. The camera is noticeably better. it's okay purchase.,4,0,1443,191,0.13236313236313235,3,1,49,0,78,11,0,0,2,0.02531645569620253
+14,Restaurant,I bought this for gift. It works okay but I wish it had warranty. Customer service was polite.,5,0,580,84,0.14482758620689656,24,1,34,0,94,18,0,0,4,0.042105263157894736
+15,Headphones,I bought this for personal use. It works okay but I wish it had better battery. Customer service was polite.,4,0,896,101,0.11272321428571429,45,1,25,0,108,20,0,0,4,0.03669724770642202
+16,Hotel,"Compared to my old Hotel, this one is about the same. The price was $89, which seems worth it.",2,0,1204,28,0.023255813953488372,25,1,4,0,94,19,0,0,3,0.031578947368421054
+17,Smartphone,I've been using the Smartphone for 68 days. Battery lasts about 7 hours which is good. Build quality feels durable.,4,0,1384,77,0.05563583815028902,9,1,19,0,115,20,0,0,4,0.034482758620689655
+18,Book,The Book arrived on time. Packaging was intact. Setup took 28 minutes. So far good.,5,0,277,86,0.3104693140794224,59,1,48,0,83,15,0,0,5,0.05952380952380952
+19,Book,"Really like the speed and durability. However, average battery. Overall 6/10.",4,0,598,93,0.15551839464882944,45,1,30,0,77,11,0,0,3,0.038461538461538464
+20,Shoes,"Really like the sound and interface. However, could be lighter. Overall 8/10.",2,0,1193,47,0.039396479463537304,20,0,3,0,77,12,0,0,3,0.038461538461538464
+21,Headphones,Upgraded from previous gen. The camera is noticeably better. satisfied purchase.,4,0,1006,91,0.09045725646123261,58,1,27,0,80,11,0,0,2,0.024691358024691357
+22,Book,I've been using the Book for 161 days. Battery lasts about 5 hours which is decent. Build quality feels acceptable.,4,0,1215,72,0.05925925925925926,44,0,17,0,115,20,0,0,4,0.034482758620689655
+23,Laptop,I've been using the Laptop for 47 days. Battery lasts about 8 hours which is average. Build quality feels plastic-y.,5,0,471,164,0.3481953290870488,30,1,31,1,116,20,0,0,4,0.03418803418803419
+24,Hotel,Decent Hotel for $359. Not perfect - software and price - but gets the job done.,4,0,205,67,0.32682926829268294,20,1,18,0,80,16,0,0,3,0.037037037037037035
+25,Hotel,The Hotel arrived a day late. Packaging was perfect. Setup took 40 minutes. So far happy.,5,0,665,121,0.18195488721804512,24,1,32,0,89,16,0,0,5,0.05555555555555555
+26,Smartphone,Been 81 days since purchase. The Smartphone is stylish but loud. Would recommend for students.,4,0,1308,99,0.07568807339449542,58,0,28,0,94,15,0,0,4,0.042105263157894736
+27,Hotel,I've been using the Hotel for 41 days. Battery lasts about 10 hours which is decent. Build quality feels solid.,5,0,194,98,0.5051546391752577,53,0,22,0,111,20,0,0,4,0.03571428571428571
+28,Headphones,I bought this for travel. It works okay but I wish it had waterproofing. Customer service was polite.,4,0,718,65,0.0905292479108635,27,1,6,0,101,18,0,0,4,0.0392156862745098
+29,Book,Decent Book for $486. Not perfect - battery life and price - but gets the job done.,5,0,769,121,0.15734720416124837,14,1,50,0,83,17,0,0,3,0.03571428571428571
+30,Shoes,Been 47 days since purchase. The Shoes is compact but expensive. Would recommend for casual users.,4,0,1368,158,0.1154970760233918,23,1,14,0,98,16,0,0,4,0.04040404040404041
+31,Hotel,Been 171 days since purchase. The Hotel is compact but heavy. Would recommend for everyone.,4,0,583,107,0.1835334476843911,9,1,23,0,91,15,0,0,4,0.043478260869565216
+32,Shoes,I've been using the Shoes for 106 days. Battery lasts about 8 hours which is decent. Build quality feels solid.,3,0,152,48,0.3157894736842105,3,1,50,0,111,20,0,0,4,0.03571428571428571
+33,Shoes,I've been using the Shoes for 49 days. Battery lasts about 8 hours which is good. Build quality feels acceptable.,5,0,1008,33,0.03273809523809524,60,0,38,0,113,20,0,0,4,0.03508771929824561
+34,Headphones,Been 164 days since purchase. The Headphones is compact but fragile. Would recommend for everyone.,5,0,1071,32,0.029878618113912233,8,1,5,0,98,15,0,0,4,0.04040404040404041
+35,Shoes,"Compared to my old Shoes, this one is a bit faster. The price was $327, which seems a bit high.",2,0,659,194,0.2943854324734446,51,1,21,0,95,20,0,0,3,0.03125
+36,Headphones,"Compared to my old Headphones, this one is similar. The price was $212, which seems worth it.",4,0,1005,121,0.12039800995024875,20,1,32,0,93,17,0,0,3,0.031914893617021274
+37,Restaurant,The Restaurant arrived early. Packaging was good. Setup took 43 minutes. So far good.,4,0,186,126,0.6774193548387096,4,1,4,0,85,14,0,0,5,0.05813953488372093
+38,Book,"Really like the design and interface. However, could be lighter. Overall 8/10.",4,0,333,150,0.45045045045045046,35,0,49,0,78,12,0,0,3,0.0379746835443038
+39,Headphones,I bought this for personal use. It works decently but I wish it had warranty. Customer service was knowledgeable.,4,0,1025,24,0.023414634146341463,6,1,18,0,113,19,0,0,4,0.03508771929824561
+40,Laptop,"Really like the speed and battery. However, software bugs. Overall 8/10.",4,0,792,188,0.23737373737373738,41,0,40,0,72,11,0,0,3,0.0410958904109589
+41,Laptop,Decent Laptop for $61. Not perfect - size and color options - but gets the job done.,3,0,538,102,0.1895910780669145,52,1,14,1,84,17,0,0,3,0.03529411764705882
+42,Headphones,The Headphones arrived a day late. Packaging was perfect. Setup took 43 minutes. So far happy.,4,0,1268,127,0.10015772870662461,32,1,49,0,94,16,0,0,5,0.05263157894736842
+43,Movie,"Really like the speed and interface. However, a bit pricey. Overall 9/10.",4,0,582,113,0.19415807560137457,8,1,1,0,73,12,0,0,3,0.04054054054054054
+44,Laptop,Decent Laptop for $335. Not perfect - size and color options - but gets the job done.,3,0,1123,167,0.14870881567230632,37,0,32,0,85,17,0,0,3,0.03488372093023256
+45,Headphones,Been 114 days since purchase. The Headphones is functional but fragile. Would recommend for students.,4,0,793,179,0.2257250945775536,14,1,43,0,101,15,0,0,4,0.0392156862745098
+46,Hotel,"Compared to my old Hotel, this one is slightly better. The price was $181, which seems a bit high.",5,0,891,101,0.11335578002244669,14,1,31,0,98,19,0,0,3,0.030303030303030304
+47,Movie,Been 26 days since purchase. The Movie is compact but loud. Would recommend for professionals.,3,0,1405,118,0.08398576512455516,26,1,47,0,94,15,0,0,4,0.042105263157894736
+48,Smartphone,"Compared to my old Smartphone, this one is about the same. The price was $310, which seems fair.",5,0,1122,147,0.13101604278074866,27,1,7,0,96,18,0,0,3,0.030927835051546393
+49,Camera,Upgraded from previous gen. The display is noticeably better. happy purchase.,5,0,153,107,0.6993464052287581,38,1,29,0,77,11,0,0,2,0.02564102564102564
+50,Movie,"Compared to my old Movie, this one is about the same. The price was $441, which seems fair.",3,0,561,103,0.1836007130124777,36,1,5,0,91,18,0,0,3,0.03260869565217391
+51,Movie,Been 37 days since purchase. The Movie is functional but heavy. Would recommend for everyone.,4,0,222,55,0.24774774774774774,31,1,29,0,93,15,0,0,4,0.0425531914893617
+52,Book,"Compared to my old Book, this one is a bit faster. The price was $143, which seems worth it.",5,0,1120,146,0.13035714285714287,32,1,19,0,92,19,0,0,3,0.03225806451612903
+53,Laptop,"Really like the design and camera. However, average battery. Overall 6/10.",4,0,250,113,0.452,35,1,35,0,74,11,0,0,3,0.04
+54,Book,The Book arrived on time. Packaging was intact. Setup took 28 minutes. So far satisfied.,4,0,1143,151,0.1321084864391951,34,1,19,0,88,15,0,0,5,0.056179775280898875
+55,Smartphone,Decent Smartphone for $155. Not perfect - battery life and price - but gets the job done.,4,0,517,120,0.23210831721470018,35,1,30,0,89,17,0,0,3,0.03333333333333333
+56,Smartphone,"Compared to my old Smartphone, this one is about the same. The price was $487, which seems a bit high.",4,0,660,88,0.13333333333333333,10,1,34,0,102,20,0,0,3,0.02912621359223301
+57,Restaurant,Decent Restaurant for $402. Not perfect - weight and price - but gets the job done.,5,0,305,189,0.6196721311475409,52,0,35,1,83,16,0,0,3,0.03571428571428571
+58,Headphones,"Really like the screen and camera. However, software bugs. Overall 6/10.",4,0,1413,154,0.10898796886058032,36,1,8,0,72,11,0,0,3,0.0410958904109589
+59,Hotel,Been 54 days since purchase. The Hotel is compact but loud. Would recommend for casual users.,2,0,885,75,0.0847457627118644,31,1,21,0,93,16,0,0,4,0.0425531914893617
+60,Book,I've been using the Book for 71 days. Battery lasts about 9 hours which is decent. Build quality feels solid.,4,0,1320,35,0.026515151515151516,36,1,45,0,109,20,0,0,4,0.03636363636363636
+61,Book,The Book arrived a day late. Packaging was perfect. Setup took 15 minutes. So far it's okay.,5,0,1284,33,0.02570093457943925,5,1,44,0,92,17,0,0,5,0.053763440860215055
+62,Smartphone,The Smartphone arrived early. Packaging was perfect. Setup took 31 minutes. So far it's okay.,5,0,606,132,0.21782178217821782,25,0,12,0,93,15,0,0,5,0.05319148936170213
+63,Laptop,I've been using the Laptop for 174 days. Battery lasts about 10 hours which is good. Build quality feels acceptable.,5,0,1452,148,0.10192837465564739,17,1,17,0,116,20,0,0,4,0.03418803418803419
+64,Book,"Compared to my old Book, this one is about the same. The price was $229, which seems reasonable.",4,0,776,180,0.23195876288659795,8,1,23,0,96,18,0,0,3,0.030927835051546393
+65,Watch,I've been using the Watch for 73 days. Battery lasts about 10 hours which is good. Build quality feels solid.,4,0,836,146,0.17464114832535885,59,1,6,0,109,20,0,0,4,0.03636363636363636
+66,Hotel,Decent Hotel for $153. Not perfect - software and warranty - but gets the job done.,3,0,1219,140,0.11484823625922888,14,1,34,1,83,16,0,0,3,0.03571428571428571
+67,Smartphone,I've been using the Smartphone for 24 days. Battery lasts about 4 hours which is good. Build quality feels plastic-y.,3,0,297,149,0.5016835016835017,12,1,39,0,117,20,0,0,4,0.03389830508474576
+68,Shoes,Been 106 days since purchase. The Shoes is compact but loud. Would recommend for students.,4,0,1260,136,0.10793650793650794,20,0,4,0,90,15,0,0,4,0.04395604395604396
+69,Camera,I've been using the Camera for 50 days. Battery lasts about 9 hours which is good. Build quality feels acceptable.,2,0,659,130,0.19726858877086495,34,1,35,0,114,20,0,0,4,0.034782608695652174
+70,Restaurant,"Compared to my old Restaurant, this one is a bit faster. The price was $98, which seems worth it.",3,0,1019,157,0.15407262021589793,38,1,6,0,97,19,0,0,3,0.030612244897959183
+71,Shoes,The Shoes arrived on time. Packaging was good. Setup took 29 minutes. So far good.,5,0,839,79,0.09415971394517282,18,1,31,0,82,15,0,0,5,0.060240963855421686
+72,Watch,Upgraded from previous gen. The battery life is noticeably better. happy purchase.,4,0,904,108,0.11946902654867257,10,1,12,0,82,12,0,0,2,0.024096385542168676
+73,Movie,"Compared to my old Movie, this one is slightly better. The price was $439, which seems worth it.",5,0,1199,167,0.13928273561301086,43,1,6,0,96,18,0,0,3,0.030927835051546393
+74,Shoes,"Compared to my old Shoes, this one is a bit faster. The price was $133, which seems reasonable.",4,0,1032,67,0.06492248062015504,36,1,30,0,95,18,0,0,3,0.03125
+75,Hotel,Decent Hotel for $284. Not perfect - weight and accessories - but gets the job done.,2,0,539,67,0.12430426716141002,20,1,50,0,84,16,0,0,3,0.03529411764705882
+76,Laptop,"Compared to my old Laptop, this one is about the same. The price was $332, which seems worth it.",4,0,1146,114,0.09947643979057591,29,1,36,0,96,19,0,0,3,0.030927835051546393
+77,Headphones,Upgraded from previous gen. The speed is noticeably better. satisfied purchase.,4,0,551,89,0.16152450090744103,5,1,34,0,79,11,0,0,2,0.025
+78,Hotel,Upgraded from previous gen. The battery life is noticeably better. it's okay purchase.,5,0,1349,176,0.13046701260192736,30,0,8,0,86,13,0,0,2,0.022988505747126436
+79,Watch,I've been using the Watch for 150 days. Battery lasts about 9 hours which is average. Build quality feels durable.,4,0,868,130,0.1497695852534562,7,1,49,0,114,20,0,0,4,0.034782608695652174
+80,Movie,Been 99 days since purchase. The Movie is compact but fragile. Would recommend for casual users.,4,0,1041,19,0.01825168107588857,10,1,10,0,96,16,0,0,4,0.041237113402061855
+81,Smartphone,"Really like the speed and camera. However, could be lighter. Overall 7/10.",2,0,803,45,0.05603985056039851,58,1,8,0,74,12,0,0,3,0.04
+82,Watch,"Really like the speed and battery. However, a bit pricey. Overall 6/10.",4,0,886,104,0.11738148984198646,30,1,8,0,71,12,0,0,3,0.041666666666666664
+83,Laptop,I bought this for travel. It works okay but I wish it had warranty. Customer service was helpful.,5,0,249,19,0.07630522088353414,40,0,16,0,97,18,0,0,4,0.04081632653061224
+84,Smartphone,"Really like the sound and camera. However, could be lighter. Overall 6/10.",4,0,1346,29,0.021545319465081723,22,1,42,0,74,12,0,0,3,0.04
+85,Laptop,I've been using the Laptop for 40 days. Battery lasts about 4 hours which is decent. Build quality feels plastic-y.,5,0,441,109,0.2471655328798186,13,1,6,0,115,20,0,0,4,0.034482758620689655
+86,Laptop,I bought this for travel. It works well but I wish it had warranty. Customer service was slow.,5,0,194,117,0.6030927835051546,7,1,18,0,94,18,0,0,4,0.042105263157894736
+87,Camera,Decent Camera for $257. Not perfect - weight and warranty - but gets the job done.,4,0,587,122,0.20783645655877342,34,1,9,0,82,16,0,0,3,0.03614457831325301
+88,Laptop,I've been using the Laptop for 64 days. Battery lasts about 12 hours which is could be better. Build quality feels premium.,3,0,515,49,0.09514563106796116,52,1,6,0,123,22,0,0,4,0.03225806451612903
+89,Headphones,Upgraded from old one. The battery life is noticeably better. happy purchase.,5,0,456,22,0.04824561403508772,28,1,35,0,77,12,0,0,2,0.02564102564102564
+90,Watch,The Watch arrived early. Packaging was perfect. Setup took 19 minutes. So far satisfied.,3,0,1275,125,0.09803921568627451,55,1,31,0,88,14,0,0,5,0.056179775280898875
+91,Restaurant,"Compared to my old Restaurant, this one is similar. The price was $351, which seems a bit high.",4,0,1092,103,0.09432234432234432,39,1,24,0,95,18,0,0,3,0.03125
+92,Smartphone,Decent Smartphone for $101. Not perfect - size and color options - but gets the job done.,5,0,1254,51,0.04066985645933014,39,1,31,0,89,17,0,0,3,0.03333333333333333
+93,Headphones,Upgraded from 2019 version. The battery life is noticeably better. happy purchase.,4,0,379,55,0.14511873350923482,49,1,50,0,82,12,0,0,2,0.024096385542168676
+94,Hotel,Decent Hotel for $395. Not perfect - weight and price - but gets the job done.,5,0,443,177,0.39954853273137697,59,1,45,0,78,16,0,0,3,0.0379746835443038
+95,Shoes,Upgraded from previous gen. The camera is noticeably better. it's okay purchase.,3,0,168,90,0.5357142857142857,4,1,6,0,80,12,0,0,2,0.024691358024691357
+96,Headphones,"Really like the design and interface. However, could be lighter. Overall 6/10.",4,0,1105,54,0.048868778280542986,6,1,27,0,78,12,0,0,3,0.0379746835443038
+97,Book,Upgraded from 2019 version. The battery life is noticeably better. good purchase.,4,0,639,72,0.11267605633802817,56,1,3,0,81,12,0,0,2,0.024390243902439025
+98,Laptop,The Laptop arrived early. Packaging was intact. Setup took 8 minutes. So far happy.,4,0,1499,126,0.08405603735823883,15,1,40,0,83,14,0,0,5,0.05952380952380952
+99,Book,Been 86 days since purchase. The Book is compact but heavy. Would recommend for professionals.,4,0,1271,170,0.13375295043273014,33,0,17,0,94,15,0,0,4,0.042105263157894736
+100,Book,"Really like the design and interface. However, average battery. Overall 6/10.",4,0,933,139,0.1489817792068596,51,1,23,0,77,11,0,0,3,0.038461538461538464
+101,Movie,"Compared to my old Movie, this one is similar. The price was $468, which seems reasonable.",4,0,1013,60,0.059230009871668314,58,1,35,0,90,16,0,0,3,0.03296703296703297
+102,Headphones,Been 28 days since purchase. The Headphones is comfortable but loud. Would recommend for professionals.,5,0,1040,79,0.07596153846153846,16,1,43,0,103,15,0,0,4,0.038461538461538464
+103,Book,"Really like the sound and battery. However, a bit pricey. Overall 9/10.",5,0,1442,142,0.09847434119278779,21,1,26,0,71,12,0,0,3,0.041666666666666664
+104,Smartphone,I bought this for travel. It works decently but I wish it had waterproofing. Customer service was slow.,4,0,341,135,0.39589442815249265,6,1,37,0,103,18,0,0,4,0.038461538461538464
+105,Book,The Book arrived a day late. Packaging was good. Setup took 31 minutes. So far good.,4,0,445,162,0.36404494382022473,51,0,50,0,84,16,0,0,5,0.058823529411764705
+106,Laptop,"Compared to my old Laptop, this one is slightly better. The price was $293, which seems reasonable.",3,0,193,91,0.47150259067357514,21,1,33,0,99,17,0,0,3,0.03
+107,Shoes,"Really like the screen and camera. However, a bit pricey. Overall 6/10.",4,0,878,46,0.05239179954441914,38,1,44,0,71,12,0,0,3,0.041666666666666664
+108,Smartphone,Been 112 days since purchase. The Smartphone is stylish but heavy. Would recommend for casual users.,4,0,1084,99,0.09132841328413284,18,0,42,0,100,16,0,0,4,0.039603960396039604
+109,Laptop,Upgraded from previous gen. The battery life is noticeably better. happy purchase.,4,0,996,174,0.1746987951807229,20,1,5,0,82,12,0,0,2,0.024096385542168676
+110,Shoes,"Compared to my old Shoes, this one is similar. The price was $77, which seems reasonable.",4,0,229,81,0.3537117903930131,44,1,45,0,89,16,0,0,3,0.03333333333333333
+111,Movie,I bought this for travel. It works decently but I wish it had better battery. Customer service was helpful.,4,0,1227,179,0.1458842705786471,27,1,15,0,107,19,0,0,4,0.037037037037037035
+112,Hotel,Upgraded from competitor. The speed is noticeably better. good purchase.,3,0,1449,71,0.04899930986887509,3,1,40,1,72,10,0,0,2,0.0273972602739726
+113,Camera,Decent Camera for $332. Not perfect - battery life and accessories - but gets the job done.,2,0,199,156,0.7839195979899497,30,1,30,0,91,17,0,0,3,0.03260869565217391
+114,Headphones,"Compared to my old Headphones, this one is about the same. The price was $331, which seems reasonable.",5,0,371,196,0.5283018867924528,44,1,11,0,102,18,0,0,3,0.02912621359223301
+115,Shoes,The Shoes arrived a day late. Packaging was intact. Setup took 31 minutes. So far it's okay.,5,0,166,106,0.6385542168674698,55,1,39,0,92,17,0,0,5,0.053763440860215055
+116,Movie,I bought this for gift. It works decently but I wish it had better battery. Customer service was helpful.,3,0,455,146,0.3208791208791209,10,1,27,0,105,19,0,0,4,0.03773584905660377
+117,Camera,"Compared to my old Camera, this one is similar. The price was $495, which seems a bit high.",4,0,536,184,0.34328358208955223,24,1,18,0,91,18,0,0,3,0.03260869565217391
+118,Book,Upgraded from 2019 version. The speed is noticeably better. satisfied purchase.,3,0,1201,151,0.1257285595337219,3,1,13,0,79,11,0,0,2,0.025
+119,Watch,"Really like the speed and durability. However, average battery. Overall 9/10.",2,0,1478,45,0.030446549391069014,37,0,46,0,77,11,0,0,3,0.038461538461538464
+120,Book,I've been using the Book for 23 days. Battery lasts about 9 hours which is good. Build quality feels premium.,2,0,1272,167,0.13128930817610063,28,1,5,0,109,20,0,0,4,0.03636363636363636
+121,Shoes,I bought this for work. It works decently but I wish it had warranty. Customer service was helpful.,4,0,242,64,0.2644628099173554,23,1,21,0,99,18,0,0,4,0.04
+122,Camera,"Compared to my old Camera, this one is similar. The price was $384, which seems worth it.",5,0,502,82,0.16334661354581673,49,1,4,0,89,17,0,0,3,0.03333333333333333
+123,Smartphone,I've been using the Smartphone for 153 days. Battery lasts about 10 hours which is decent. Build quality feels solid.,4,0,1258,183,0.14546899841017488,58,1,47,0,117,20,0,0,4,0.03389830508474576
+124,Shoes,I've been using the Shoes for 61 days. Battery lasts about 11 hours which is decent. Build quality feels solid.,4,0,556,147,0.2643884892086331,28,1,22,0,111,20,0,0,4,0.03571428571428571
+125,Hotel,I've been using the Hotel for 133 days. Battery lasts about 6 hours which is could be better. Build quality feels acceptable.,2,0,1274,166,0.130298273155416,13,0,32,0,125,22,0,0,4,0.031746031746031744
+126,Book,"Compared to my old Book, this one is a bit faster. The price was $63, which seems reasonable.",4,0,370,42,0.11351351351351352,4,1,32,0,93,18,0,0,3,0.031914893617021274
+127,Headphones,The Headphones arrived a day late. Packaging was perfect. Setup took 10 minutes. So far happy.,5,0,271,87,0.3210332103321033,41,1,26,0,94,16,0,0,5,0.05263157894736842
+128,Smartphone,I've been using the Smartphone for 152 days. Battery lasts about 12 hours which is good. Build quality feels durable.,5,0,1283,103,0.08028059236165237,52,1,47,0,117,20,0,0,4,0.03389830508474576
+129,Laptop,I bought this for work. It works well but I wish it had warranty. Customer service was polite.,5,0,458,178,0.388646288209607,34,1,12,0,94,18,0,0,4,0.042105263157894736
+130,Movie,Been 54 days since purchase. The Movie is functional but loud. Would recommend for everyone.,4,0,498,131,0.26305220883534136,28,1,16,0,92,15,0,0,4,0.043010752688172046
+131,Movie,The Movie arrived early. Packaging was intact. Setup took 21 minutes. So far it's okay.,4,0,119,194,1.6302521008403361,56,1,18,0,87,15,0,0,5,0.056818181818181816
+132,Shoes,The Shoes arrived on time. Packaging was perfect. Setup took 41 minutes. So far it's okay.,4,0,1458,141,0.09670781893004116,42,0,34,1,90,16,0,0,5,0.054945054945054944
+133,Hotel,Decent Hotel for $133. Not perfect - weight and accessories - but gets the job done.,4,0,306,98,0.3202614379084967,26,1,16,0,84,16,0,0,3,0.03529411764705882
+134,Camera,I bought this for gift. It works okay but I wish it had waterproofing. Customer service was polite.,4,0,119,60,0.5042016806722689,29,1,40,0,99,18,0,0,4,0.04
+135,Shoes,Upgraded from old one. The display is noticeably better. good purchase.,4,0,1430,181,0.12657342657342657,37,0,49,0,71,11,0,0,2,0.027777777777777776
+136,Shoes,Upgraded from old one. The camera is noticeably better. satisfied purchase.,5,0,843,165,0.19572953736654805,36,1,26,0,75,11,0,0,2,0.02631578947368421
+137,Smartphone,"Compared to my old Smartphone, this one is slightly better. The price was $499, which seems worth it.",3,0,449,22,0.04899777282850779,5,1,20,0,101,18,0,0,3,0.029411764705882353
+138,Hotel,Been 145 days since purchase. The Hotel is compact but fragile. Would recommend for casual users.,4,0,1195,17,0.014225941422594143,47,1,48,0,97,16,0,0,4,0.04081632653061224
+139,Smartphone,"Really like the design and durability. However, could be lighter. Overall 6/10.",4,0,1404,131,0.0933048433048433,42,1,44,0,79,12,0,0,3,0.0375
+140,Watch,Decent Watch for $84. Not perfect - size and accessories - but gets the job done.,3,0,399,29,0.07268170426065163,20,1,4,0,81,16,0,0,3,0.036585365853658534
+141,Headphones,I bought this for travel. It works okay but I wish it had better battery. Customer service was slow.,4,0,206,185,0.8980582524271845,16,1,15,0,100,19,0,0,4,0.039603960396039604
+142,Shoes,I've been using the Shoes for 47 days. Battery lasts about 8 hours which is good. Build quality feels plastic-y.,5,0,998,64,0.06412825651302605,4,1,22,0,112,20,0,0,4,0.035398230088495575
+143,Camera,I've been using the Camera for 129 days. Battery lasts about 11 hours which is average. Build quality feels durable.,5,0,589,97,0.16468590831918506,49,0,34,0,116,20,0,0,4,0.03418803418803419
+144,Watch,Upgraded from 2019 version. The battery life is noticeably better. good purchase.,4,0,245,18,0.07346938775510205,16,1,5,0,81,12,0,0,2,0.024390243902439025
+145,Smartphone,Decent Smartphone for $447. Not perfect - weight and color options - but gets the job done.,5,0,441,61,0.1383219954648526,38,1,21,0,91,17,0,0,3,0.03260869565217391
+146,Movie,Upgraded from 2019 version. The battery life is noticeably better. it's okay purchase.,5,0,539,95,0.17625231910946196,4,1,44,0,86,13,0,0,2,0.022988505747126436
+147,Movie,"Compared to my old Movie, this one is similar. The price was $139, which seems a bit high.",5,0,784,104,0.1326530612244898,59,1,26,0,90,18,0,0,3,0.03296703296703297
+148,Laptop,I bought this for travel. It works well but I wish it had warranty. Customer service was polite.,4,0,637,36,0.0565149136577708,28,1,49,0,96,18,0,0,4,0.041237113402061855
+149,Headphones,Upgraded from previous gen. The battery life is noticeably better. satisfied purchase.,4,0,1005,174,0.17313432835820897,12,1,14,0,86,12,0,0,2,0.022988505747126436
+150,Shoes,"Compared to my old Shoes, this one is a bit faster. The price was $375, which seems fair.",3,0,681,66,0.09691629955947137,53,1,17,0,89,18,0,0,3,0.03333333333333333
+151,Smartphone,The Smartphone arrived early. Packaging was good. Setup took 29 minutes. So far satisfied.,4,0,820,105,0.12804878048780488,43,1,32,0,90,14,0,0,5,0.054945054945054944
+152,Smartphone,Been 104 days since purchase. The Smartphone is compact but fragile. Would recommend for casual users.,4,0,397,182,0.45843828715365237,39,1,20,0,102,16,0,0,4,0.038834951456310676
+153,Movie,The Movie arrived on time. Packaging was good. Setup took 31 minutes. So far it's okay.,4,0,1338,135,0.10089686098654709,48,1,11,0,87,16,0,0,5,0.056818181818181816
+154,Hotel,Upgraded from competitor. The speed is noticeably better. it's okay purchase.,4,0,1024,131,0.1279296875,55,1,15,0,77,11,0,0,2,0.02564102564102564
+155,Restaurant,I've been using the Restaurant for 147 days. Battery lasts about 10 hours which is good. Build quality feels acceptable.,3,0,1308,197,0.15061162079510704,60,1,29,0,120,20,0,0,4,0.03305785123966942
+156,Shoes,"Compared to my old Shoes, this one is similar. The price was $213, which seems worth it.",5,0,515,15,0.02912621359223301,42,1,0,0,88,17,0,0,3,0.033707865168539325
+157,Hotel,I've been using the Hotel for 160 days. Battery lasts about 11 hours which is decent. Build quality feels acceptable.,2,0,953,60,0.06295907660020986,13,1,39,0,117,20,0,0,4,0.03389830508474576
+158,Book,"Compared to my old Book, this one is slightly better. The price was $408, which seems worth it.",4,0,748,81,0.10828877005347594,36,1,39,0,95,18,0,0,3,0.03125
+159,Headphones,Upgraded from old one. The speed is noticeably better. satisfied purchase.,4,0,1137,155,0.1363236587510994,23,1,7,0,74,11,0,0,2,0.02666666666666667
+160,Shoes,"Really like the screen and battery. However, software bugs. Overall 8/10.",4,0,163,101,0.6196319018404908,27,1,10,0,73,11,0,0,3,0.04054054054054054
+161,Restaurant,"Compared to my old Restaurant, this one is slightly better. The price was $274, which seems reasonable.",3,0,1090,149,0.13669724770642203,22,1,9,0,103,17,0,0,3,0.028846153846153848
+162,Laptop,"Compared to my old Laptop, this one is a bit faster. The price was $497, which seems fair.",5,0,1474,45,0.030529172320217096,20,0,17,0,90,18,0,0,3,0.03296703296703297
+163,Book,The Book arrived on time. Packaging was good. Setup took 14 minutes. So far it's okay.,3,0,1320,166,0.12575757575757576,43,1,44,0,86,16,0,0,5,0.05747126436781609
+164,Shoes,Been 90 days since purchase. The Shoes is stylish but fragile. Would recommend for casual users.,4,0,819,137,0.16727716727716727,32,1,18,0,96,16,0,0,4,0.041237113402061855
+165,Book,"Compared to my old Book, this one is about the same. The price was $225, which seems worth it.",5,0,1275,139,0.10901960784313726,10,1,29,0,94,19,0,0,3,0.031578947368421054
+166,Laptop,Upgraded from old one. The battery life is noticeably better. happy purchase.,5,0,990,198,0.2,25,1,37,0,77,12,0,0,2,0.02564102564102564
+167,Movie,"Really like the sound and battery. However, average battery. Overall 7/10.",5,0,837,121,0.14456391875746716,12,1,42,0,74,11,0,0,3,0.04
+168,Smartphone,The Smartphone arrived a day late. Packaging was good. Setup took 13 minutes. So far good.,5,0,651,120,0.18433179723502305,37,1,2,1,90,16,0,0,5,0.054945054945054944
+169,Book,Upgraded from old one. The battery life is noticeably better. it's okay purchase.,4,0,172,192,1.1162790697674418,41,1,46,0,81,13,0,0,2,0.024390243902439025
+170,Camera,I've been using the Camera for 166 days. Battery lasts about 11 hours which is decent. Build quality feels durable.,5,0,635,194,0.30551181102362207,18,1,33,0,115,20,0,0,4,0.034482758620689655
+171,Shoes,The Shoes arrived on time. Packaging was perfect. Setup took 33 minutes. So far satisfied.,4,0,1186,126,0.10623946037099494,3,1,28,0,90,15,0,0,5,0.054945054945054944
+172,Shoes,I've been using the Shoes for 29 days. Battery lasts about 12 hours which is average. Build quality feels plastic-y.,4,0,1013,104,0.10266535044422508,17,1,16,0,116,20,0,0,4,0.03418803418803419
+173,Smartphone,The Smartphone arrived early. Packaging was intact. Setup took 13 minutes. So far happy.,4,0,223,81,0.3632286995515695,55,1,28,0,88,14,0,0,5,0.056179775280898875
+174,Watch,"Really like the screen and camera. However, average battery. Overall 8/10.",5,0,1276,15,0.011755485893416929,35,1,49,0,74,11,0,0,3,0.04
+175,Restaurant,"Really like the sound and camera. However, average battery. Overall 7/10.",5,0,1391,191,0.13731128684399713,25,1,40,0,73,11,0,0,3,0.04054054054054054
+176,Watch,"Compared to my old Watch, this one is a bit faster. The price was $275, which seems worth it.",4,0,139,135,0.9712230215827338,42,0,44,0,93,19,0,0,3,0.031914893617021274
+177,Smartphone,"Compared to my old Smartphone, this one is slightly better. The price was $78, which seems worth it.",3,0,389,121,0.3110539845758355,13,1,35,0,100,18,0,0,3,0.0297029702970297
+178,Watch,I've been using the Watch for 39 days. Battery lasts about 5 hours which is could be better. Build quality feels acceptable.,4,0,716,104,0.1452513966480447,29,0,15,0,124,22,0,0,4,0.032
+179,Movie,The Movie arrived a day late. Packaging was intact. Setup took 18 minutes. So far it's okay.,2,0,207,152,0.7342995169082126,14,0,1,0,92,17,0,0,5,0.053763440860215055
+180,Laptop,The Laptop arrived early. Packaging was intact. Setup took 25 minutes. So far satisfied.,4,0,379,132,0.3482849604221636,49,0,22,1,88,14,0,0,5,0.056179775280898875
+181,Watch,Decent Watch for $107. Not perfect - software and color options - but gets the job done.,4,0,989,163,0.16481294236602628,17,1,37,0,88,17,0,0,3,0.033707865168539325
+182,Book,I've been using the Book for 111 days. Battery lasts about 4 hours which is good. Build quality feels plastic-y.,3,0,1040,161,0.1548076923076923,50,1,29,0,112,20,0,0,4,0.035398230088495575
+183,Headphones,"Really like the speed and interface. However, average battery. Overall 6/10.",3,0,1244,195,0.1567524115755627,7,1,49,0,76,11,0,0,3,0.03896103896103896
+184,Shoes,I bought this for personal use. It works okay but I wish it had better battery. Customer service was helpful.,5,0,1037,37,0.03567984570877531,8,1,11,0,109,20,0,0,4,0.03636363636363636
+185,Laptop,The Laptop arrived on time. Packaging was perfect. Setup took 18 minutes. So far good.,4,0,1185,155,0.1308016877637131,31,1,36,0,86,15,0,0,5,0.05747126436781609
+186,Camera,"Compared to my old Camera, this one is a bit faster. The price was $253, which seems reasonable.",3,0,1251,196,0.15667466027178256,5,1,22,0,96,18,0,0,3,0.030927835051546393
+187,Hotel,"Compared to my old Hotel, this one is a bit faster. The price was $99, which seems fair.",4,0,551,129,0.23411978221415608,25,0,3,0,88,18,0,0,3,0.033707865168539325
+188,Watch,I bought this for work. It works decently but I wish it had waterproofing. Customer service was polite.,5,0,279,70,0.25089605734767023,49,1,47,1,103,18,0,0,4,0.038461538461538464
+189,Hotel,Been 46 days since purchase. The Hotel is comfortable but loud. Would recommend for casual users.,4,0,186,92,0.4946236559139785,56,1,31,0,97,16,0,0,4,0.04081632653061224
+190,Hotel,I bought this for personal use. It works well but I wish it had warranty. Customer service was slow.,4,0,1278,19,0.01486697965571205,57,1,37,0,100,19,0,0,4,0.039603960396039604
+191,Shoes,Upgraded from previous gen. The speed is noticeably better. it's okay purchase.,3,0,676,110,0.16272189349112426,52,1,21,0,79,12,0,0,2,0.025
+192,Headphones,The Headphones arrived a day late. Packaging was intact. Setup took 38 minutes. So far good.,3,0,391,191,0.4884910485933504,17,1,13,0,92,16,0,0,5,0.053763440860215055
+193,Laptop,"Really like the sound and battery. However, could be lighter. Overall 8/10.",3,0,668,163,0.2440119760479042,25,1,32,0,75,12,0,0,3,0.039473684210526314
+194,Book,I bought this for work. It works well but I wish it had warranty. Customer service was knowledgeable.,5,0,743,46,0.06191117092866756,32,0,8,0,101,18,0,0,4,0.0392156862745098
+195,Shoes,Been 147 days since purchase. The Shoes is compact but heavy. Would recommend for students.,4,0,1485,36,0.024242424242424242,10,0,25,0,91,15,0,0,4,0.043478260869565216
+196,Laptop,"Compared to my old Laptop, this one is similar. The price was $449, which seems worth it.",4,0,1386,49,0.03535353535353535,4,0,3,0,89,17,0,0,3,0.03333333333333333
+197,Hotel,I've been using the Hotel for 50 days. Battery lasts about 10 hours which is average. Build quality feels acceptable.,4,0,173,23,0.1329479768786127,14,1,49,0,117,20,0,0,4,0.03389830508474576
+198,Headphones,Upgraded from old one. The speed is noticeably better. happy purchase.,5,0,1380,102,0.07391304347826087,27,0,22,1,70,11,0,0,2,0.028169014084507043
+199,Restaurant,Decent Restaurant for $464. Not perfect - software and accessories - but gets the job done.,4,0,760,161,0.2118421052631579,9,1,6,0,91,16,0,0,3,0.03260869565217391
+200,Watch,Decent Watch for $274. Not perfect - battery life and price - but gets the job done.,4,0,257,181,0.7042801556420234,55,1,19,0,84,17,0,0,3,0.03529411764705882
+201,Movie,Decent Movie for $341. Not perfect - size and accessories - but gets the job done.,4,0,231,177,0.7662337662337663,16,1,17,0,82,16,0,0,3,0.03614457831325301
+202,Headphones,Been 180 days since purchase. The Headphones is comfortable but heavy. Would recommend for professionals.,5,0,213,36,0.16901408450704225,23,1,4,0,105,15,0,0,4,0.03773584905660377
+203,Restaurant,Decent Restaurant for $274. Not perfect - software and color options - but gets the job done.,4,0,1307,29,0.02218821729150727,34,1,44,0,93,17,0,0,3,0.031914893617021274
+204,Shoes,"Really like the speed and durability. However, a bit pricey. Overall 9/10.",3,0,582,91,0.1563573883161512,16,1,10,0,74,12,0,0,3,0.04
+205,Shoes,"Really like the screen and battery. However, average battery. Overall 7/10.",4,0,725,95,0.1310344827586207,39,0,10,0,75,11,0,0,3,0.039473684210526314
+206,Headphones,"Really like the screen and durability. However, could be lighter. Overall 8/10.",4,0,978,168,0.17177914110429449,19,0,23,0,79,12,0,0,3,0.0375
+207,Book,The Book arrived a day late. Packaging was good. Setup took 12 minutes. So far satisfied.,4,0,636,75,0.1179245283018868,42,1,15,0,89,16,0,0,5,0.05555555555555555
+208,Hotel,The Hotel arrived a day late. Packaging was good. Setup took 18 minutes. So far happy.,3,0,1245,25,0.020080321285140562,40,0,10,0,86,16,0,0,5,0.05747126436781609
+209,Shoes,Upgraded from competitor. The speed is noticeably better. good purchase.,3,0,211,73,0.3459715639810427,14,0,16,0,72,10,0,0,2,0.0273972602739726
+210,Hotel,"Really like the sound and camera. However, could be lighter. Overall 9/10.",5,0,1486,39,0.026244952893674293,59,1,18,0,74,12,0,0,3,0.04
+211,Laptop,"Really like the design and camera. However, a bit pricey. Overall 9/10.",4,0,591,117,0.19796954314720813,8,0,13,0,71,12,0,0,3,0.041666666666666664
+212,Restaurant,Been 170 days since purchase. The Restaurant is compact but loud. Would recommend for everyone.,3,0,1151,102,0.08861859252823631,32,1,41,0,95,15,0,0,4,0.041666666666666664
+213,Headphones,Upgraded from old one. The battery life is noticeably better. happy purchase.,4,0,1131,19,0.016799292661361626,10,1,29,0,77,12,0,0,2,0.02564102564102564
+214,Headphones,"Really like the screen and camera. However, could be lighter. Overall 9/10.",5,0,1332,200,0.15015015015015015,34,1,39,0,75,12,0,0,3,0.039473684210526314
+215,Restaurant,Been 27 days since purchase. The Restaurant is stylish but expensive. Would recommend for casual users.,5,0,1011,139,0.13748763600395647,33,0,28,0,103,16,0,0,4,0.038461538461538464
+216,Watch,Been 150 days since purchase. The Watch is compact but loud. Would recommend for professionals.,3,0,1375,180,0.13090909090909092,25,1,27,0,95,15,0,0,4,0.041666666666666664
+217,Camera,I bought this for personal use. It works okay but I wish it had waterproofing. Customer service was polite.,5,0,1111,92,0.08280828082808281,18,1,3,1,107,19,0,0,4,0.037037037037037035
+218,Shoes,Been 96 days since purchase. The Shoes is functional but fragile. Would recommend for casual users.,5,0,1350,171,0.12666666666666668,53,1,6,0,99,16,0,0,4,0.04
+219,Smartphone,The Smartphone arrived early. Packaging was intact. Setup took 23 minutes. So far happy.,3,0,862,198,0.2296983758700696,51,1,40,0,88,14,0,0,5,0.056179775280898875
+220,Headphones,"Really like the screen and durability. However, a bit pricey. Overall 7/10.",4,0,1494,194,0.12985274431057564,38,1,46,0,75,12,0,0,3,0.039473684210526314
+221,Shoes,I've been using the Shoes for 76 days. Battery lasts about 12 hours which is decent. Build quality feels plastic-y.,5,0,1205,166,0.13775933609958507,19,1,49,0,115,20,0,0,4,0.034482758620689655
+222,Restaurant,The Restaurant arrived on time. Packaging was perfect. Setup took 8 minutes. So far good.,3,0,971,120,0.12358393408856849,8,0,27,0,89,15,0,0,5,0.05555555555555555
+223,Hotel,I bought this for personal use. It works okay but I wish it had warranty. Customer service was polite.,5,0,1244,109,0.08762057877813505,10,1,26,0,102,19,0,0,4,0.038834951456310676
+224,Shoes,Been 15 days since purchase. The Shoes is functional but fragile. Would recommend for professionals.,4,0,734,159,0.21662125340599456,31,1,50,0,100,15,0,0,4,0.039603960396039604
+225,Book,"Compared to my old Book, this one is slightly better. The price was $429, which seems worth it.",5,0,1168,63,0.05393835616438356,51,1,1,0,95,18,0,0,3,0.03125
+226,Movie,"Compared to my old Movie, this one is a bit faster. The price was $225, which seems fair.",3,0,623,37,0.0593900481540931,12,1,26,0,89,18,0,0,3,0.03333333333333333
+227,Smartphone,Decent Smartphone for $477. Not perfect - software and accessories - but gets the job done.,3,0,159,119,0.7484276729559748,43,1,1,0,91,16,0,0,3,0.03260869565217391
+228,Book,The Book arrived a day late. Packaging was good. Setup took 33 minutes. So far good.,4,0,1492,112,0.07506702412868632,25,1,13,0,84,16,0,0,5,0.058823529411764705
+229,Movie,Been 16 days since purchase. The Movie is functional but loud. Would recommend for casual users.,4,0,104,170,1.6346153846153846,33,0,0,0,96,16,0,0,4,0.041237113402061855
+230,Restaurant,Upgraded from old one. The display is noticeably better. good purchase.,3,0,1356,175,0.1290560471976401,22,1,14,0,71,11,0,0,2,0.027777777777777776
+231,Hotel,Decent Hotel for $465. Not perfect - weight and warranty - but gets the job done.,2,0,974,179,0.1837782340862423,46,1,3,0,81,16,0,0,3,0.036585365853658534
+232,Shoes,"Really like the screen and battery. However, average battery. Overall 6/10.",3,0,736,31,0.042119565217391304,43,1,1,0,75,11,0,0,3,0.039473684210526314
+233,Smartphone,Decent Smartphone for $57. Not perfect - software and warranty - but gets the job done.,4,0,984,31,0.031504065040650404,9,1,35,0,87,16,0,0,3,0.03409090909090909
+234,Restaurant,"Really like the screen and battery. However, could be lighter. Overall 8/10.",4,0,1371,128,0.09336250911743253,14,1,2,0,76,12,0,0,3,0.03896103896103896
+235,Camera,"Really like the sound and battery. However, could be lighter. Overall 6/10.",4,0,1057,168,0.15894039735099338,47,1,37,0,75,12,0,0,3,0.039473684210526314
+236,Shoes,Been 112 days since purchase. The Shoes is compact but fragile. Would recommend for everyone.,2,0,335,51,0.15223880597014924,21,1,40,0,93,15,0,0,4,0.0425531914893617
+237,Shoes,I've been using the Shoes for 12 days. Battery lasts about 7 hours which is decent. Build quality feels premium.,4,0,862,184,0.21345707656612528,13,1,39,0,112,20,0,0,4,0.035398230088495575
+238,Laptop,The Laptop arrived a day late. Packaging was good. Setup took 28 minutes. So far it's okay.,3,0,894,180,0.20134228187919462,51,1,31,0,91,17,0,0,5,0.05434782608695652
+239,Headphones,Decent Headphones for $126. Not perfect - software and color options - but gets the job done.,4,0,820,73,0.08902439024390243,40,0,32,0,93,17,0,0,3,0.031914893617021274
+240,Restaurant,Upgraded from 2019 version. The display is noticeably better. happy purchase.,4,0,1482,99,0.06680161943319839,19,1,49,0,77,11,0,0,2,0.02564102564102564
+241,Camera,I bought this for personal use. It works decently but I wish it had more colors. Customer service was polite.,4,0,955,68,0.0712041884816754,31,1,35,0,109,20,0,0,4,0.03636363636363636
+242,Headphones,"Compared to my old Headphones, this one is about the same. The price was $410, which seems a bit high.",3,0,1266,130,0.10268562401263823,43,1,5,0,102,20,0,0,3,0.02912621359223301
+243,Movie,"Compared to my old Movie, this one is similar. The price was $139, which seems a bit high.",4,0,522,48,0.09195402298850575,58,1,27,0,90,18,0,0,3,0.03296703296703297
+244,Hotel,"Compared to my old Hotel, this one is similar. The price was $23, which seems reasonable.",4,0,458,121,0.26419213973799127,18,0,39,0,89,16,0,0,3,0.03333333333333333
+245,Hotel,"Really like the design and durability. However, average battery. Overall 7/10.",4,0,1046,21,0.020076481835564052,7,1,43,0,78,11,0,0,3,0.0379746835443038
+246,Restaurant,Decent Restaurant for $363. Not perfect - software and warranty - but gets the job done.,3,0,900,58,0.06444444444444444,7,1,0,0,88,16,0,0,3,0.033707865168539325
+247,Headphones,Upgraded from 2019 version. The speed is noticeably better. happy purchase.,4,0,129,101,0.7829457364341085,55,0,42,0,75,11,0,0,2,0.02631578947368421
+248,Laptop,"Compared to my old Laptop, this one is similar. The price was $498, which seems worth it.",4,0,1447,86,0.05943331029716655,44,1,2,0,89,17,0,0,3,0.03333333333333333
+249,Watch,"Really like the speed and battery. However, a bit pricey. Overall 7/10.",4,0,977,77,0.07881269191402251,42,0,8,0,71,12,0,0,3,0.041666666666666664
+250,Camera,Perfect perfect perfect! No issues at all! Buy with confidence!,1,1,14,1,0.07142857142857142,28,0,2,1,63,10,3,0,3,0.046875
+251,Shoes,Wow! Just wow! This Shoes is incredible! 5 stars isn't enough!,5,1,42,1,0.023809523809523808,18,0,0,0,62,11,4,0,4,0.06349206349206349
+252,Shoes,Excellent Shoes! Works flawlessly! Shipping was fast! Great seller!,5,1,35,1,0.02857142857142857,2,1,1,1,67,9,4,0,5,0.07352941176470588
+253,Watch,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,12,8,0.6666666666666666,7,1,0,0,71,10,3,0,3,0.041666666666666664
+254,Headphones,Perfect perfect perfect! No issues at all! Buy with confidence!,1,1,12,4,0.3333333333333333,7,0,0,0,63,10,3,0,3,0.046875
+255,Watch,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,39,4,0.10256410256410256,23,0,0,0,63,10,3,0,3,0.046875
+256,Hotel,This is the best Hotel I've ever owned! Can't believe the quality at this price!,5,1,24,7,0.2916666666666667,20,0,0,1,80,15,2,0,4,0.04938271604938271
+257,Headphones,Best Headphones on the market! Beats all competitors! You won't regret it!,1,1,25,7,0.28,1,0,0,1,74,12,3,0,4,0.05333333333333334
+258,Camera,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,30,5,0.16666666666666666,24,0,0,1,71,10,3,0,3,0.041666666666666664
+259,Watch,Wow! Just wow! This Watch is incredible! 5 stars isn't enough!,5,1,1,1,1.0,2,0,0,1,62,11,4,0,4,0.06349206349206349
+260,Restaurant,Excellent Restaurant! Works flawlessly! Shipping was fast! Great seller!,5,1,20,2,0.1,6,1,0,1,72,9,4,0,5,0.0684931506849315
+261,Headphones,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,17,6,0.35294117647058826,20,0,0,0,63,10,3,0,3,0.046875
+262,Restaurant,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,16,8,0.5,16,0,0,1,71,10,3,0,3,0.041666666666666664
+263,Headphones,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,44,3,0.06818181818181818,24,0,0,0,68,9,4,0,4,0.057971014492753624
+264,Laptop,This is the best Laptop I've ever owned! Can't believe the quality at this price!,5,1,25,7,0.28,0,0,0,0,81,15,2,0,4,0.04878048780487805
+265,Restaurant,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,33,7,0.21212121212121213,28,0,1,1,68,9,4,0,4,0.057971014492753624
+266,Laptop,This is the best Laptop I've ever owned! Can't believe the quality at this price!,5,1,23,3,0.13043478260869565,11,1,0,0,81,15,2,0,4,0.04878048780487805
+267,Headphones,Best Headphones on the market! Beats all competitors! You won't regret it!,1,1,5,7,1.4,25,0,0,0,74,12,3,0,4,0.05333333333333334
+268,Headphones,Wow! Just wow! This Headphones is incredible! 5 stars isn't enough!,1,1,12,2,0.16666666666666666,11,0,0,0,67,11,4,0,4,0.058823529411764705
+269,Watch,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,27,8,0.2962962962962963,24,0,0,0,68,9,4,0,4,0.057971014492753624
+270,Laptop,Super happy with this purchase! Worth every penny! Totally recommended!,1,1,5,6,1.2,12,0,0,0,71,10,3,0,3,0.041666666666666664
+271,Smartphone,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,1,1,1.0,21,0,0,0,68,9,4,0,4,0.057971014492753624
+272,Camera,Best Camera on the market! Beats all competitors! You won't regret it!,5,1,22,7,0.3181818181818182,26,1,2,1,70,12,3,0,4,0.056338028169014086
+273,Shoes,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,4,6,1.5,0,0,1,0,71,10,3,0,3,0.041666666666666664
+274,Headphones,Absolutely love this Headphones! So much better than expected! Everyone should get one!,5,1,34,5,0.14705882352941177,0,0,0,1,87,13,3,0,4,0.045454545454545456
+275,Hotel,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,1,6,6.0,16,1,2,1,71,10,3,0,3,0.041666666666666664
+276,Hotel,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,26,2,0.07692307692307693,20,1,1,1,63,10,3,0,3,0.046875
+277,Restaurant,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,10,1,0.1,30,0,1,1,68,9,4,0,4,0.057971014492753624
+278,Hotel,Wow! Just wow! This Hotel is incredible! 5 stars isn't enough!,5,1,8,8,1.0,12,0,0,1,62,11,4,0,4,0.06349206349206349
+279,Laptop,This is the best Laptop I've ever owned! Can't believe the quality at this price!,5,1,2,3,1.5,1,1,1,0,81,15,2,0,4,0.04878048780487805
+280,Camera,Best Camera on the market! Beats all competitors! You won't regret it!,5,1,43,2,0.046511627906976744,22,0,0,1,70,12,3,0,4,0.056338028169014086
+281,Shoes,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,39,2,0.05128205128205128,17,1,1,1,63,10,3,0,3,0.046875
+282,Movie,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,15,5,0.3333333333333333,7,0,0,0,71,10,3,0,3,0.041666666666666664
+283,Watch,This is the best Watch I've ever owned! Can't believe the quality at this price!,5,1,9,6,0.6666666666666666,2,0,0,0,80,15,2,0,4,0.04938271604938271
+284,Watch,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,21,6,0.2857142857142857,0,0,0,0,71,10,3,0,3,0.041666666666666664
+285,Restaurant,Absolutely love this Restaurant! So much better than expected! Everyone should get one!,5,1,30,6,0.2,14,1,0,0,87,13,3,0,4,0.045454545454545456
+286,Book,Amazing quality! Very satisfied! Will buy again! Highly recommended!,1,1,43,1,0.023255813953488372,14,0,0,0,68,9,4,0,4,0.057971014492753624
+287,Book,Best Book on the market! Beats all competitors! You won't regret it!,5,1,14,8,0.5714285714285714,17,0,1,0,68,12,3,0,4,0.057971014492753624
+288,Watch,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,4,3,0.75,2,0,2,1,63,10,3,0,3,0.046875
+289,Headphones,Absolutely love this Headphones! So much better than expected! Everyone should get one!,5,1,22,7,0.3181818181818182,16,0,0,0,87,13,3,0,4,0.045454545454545456
+290,Camera,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,13,7,0.5384615384615384,15,0,0,1,68,9,4,0,4,0.057971014492753624
+291,Camera,Best Camera on the market! Beats all competitors! You won't regret it!,5,1,37,3,0.08108108108108109,20,0,0,0,70,12,3,0,4,0.056338028169014086
+292,Watch,Absolutely love this Watch! So much better than expected! Everyone should get one!,5,1,37,2,0.05405405405405406,9,0,2,1,82,13,3,0,4,0.04819277108433735
+293,Headphones,Absolutely love this Headphones! So much better than expected! Everyone should get one!,1,1,31,3,0.0967741935483871,0,1,0,0,87,13,3,0,4,0.045454545454545456
+294,Headphones,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,8,4,0.5,14,0,2,1,71,10,3,0,3,0.041666666666666664
+295,Restaurant,This is the best Restaurant I've ever owned! Can't believe the quality at this price!,5,1,42,7,0.16666666666666666,25,0,0,0,85,15,2,0,4,0.046511627906976744
+296,Laptop,Best Laptop on the market! Beats all competitors! You won't regret it!,5,1,33,4,0.12121212121212122,23,1,0,1,70,12,3,0,4,0.056338028169014086
+297,Laptop,Wow! Just wow! This Laptop is incredible! 5 stars isn't enough!,5,1,42,7,0.16666666666666666,9,0,0,1,63,11,4,0,4,0.0625
+298,Movie,Wow! Just wow! This Movie is incredible! 5 stars isn't enough!,5,1,45,1,0.022222222222222223,22,0,0,0,62,11,4,0,4,0.06349206349206349
+299,Book,This is the best Book I've ever owned! Can't believe the quality at this price!,5,1,14,2,0.14285714285714285,24,0,0,0,79,15,2,0,4,0.05
+300,Shoes,This is the best Shoes I've ever owned! Can't believe the quality at this price!,1,1,37,4,0.10810810810810811,7,0,1,0,80,15,2,0,4,0.04938271604938271
+301,Laptop,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,35,3,0.08571428571428572,26,0,0,1,68,9,4,0,4,0.057971014492753624
+302,Movie,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,29,3,0.10344827586206896,27,0,2,1,68,9,4,0,4,0.057971014492753624
+303,Book,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,43,1,0.023255813953488372,11,0,1,0,63,10,3,0,3,0.046875
+304,Headphones,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,18,3,0.16666666666666666,1,0,0,0,63,10,3,0,3,0.046875
+305,Headphones,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,17,7,0.4117647058823529,0,0,0,1,71,10,3,0,3,0.041666666666666664
+306,Watch,Excellent Watch! Works flawlessly! Shipping was fast! Great seller!,5,1,42,3,0.07142857142857142,9,0,1,0,67,9,4,0,5,0.07352941176470588
+307,Book,Perfect perfect perfect! No issues at all! Buy with confidence!,1,1,8,2,0.25,18,0,0,0,63,10,3,0,3,0.046875
+308,Shoes,Amazing quality! Very satisfied! Will buy again! Highly recommended!,1,1,15,5,0.3333333333333333,17,1,0,1,68,9,4,0,4,0.057971014492753624
+309,Laptop,Wow! Just wow! This Laptop is incredible! 5 stars isn't enough!,5,1,20,8,0.4,16,0,1,0,63,11,4,0,4,0.0625
+310,Book,This is the best Book I've ever owned! Can't believe the quality at this price!,5,1,11,6,0.5454545454545454,1,0,1,1,79,15,2,0,4,0.05
+311,Movie,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,9,5,0.5555555555555556,21,0,0,0,71,10,3,0,3,0.041666666666666664
+312,Book,Amazing quality! Very satisfied! Will buy again! Highly recommended!,1,1,41,6,0.14634146341463414,0,0,0,0,68,9,4,0,4,0.057971014492753624
+313,Hotel,Excellent Hotel! Works flawlessly! Shipping was fast! Great seller!,5,1,33,5,0.15151515151515152,18,0,1,1,67,9,4,0,5,0.07352941176470588
+314,Watch,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,6,5,0.8333333333333334,15,1,0,0,68,9,4,0,4,0.057971014492753624
+315,Watch,This is the best Watch I've ever owned! Can't believe the quality at this price!,1,1,4,2,0.5,2,1,1,0,80,15,2,0,4,0.04938271604938271
+316,Restaurant,Wow! Just wow! This Restaurant is incredible! 5 stars isn't enough!,5,1,33,2,0.06060606060606061,24,0,1,0,67,11,4,0,4,0.058823529411764705
+317,Restaurant,Excellent Restaurant! Works flawlessly! Shipping was fast! Great seller!,5,1,43,1,0.023255813953488372,10,0,1,0,72,9,4,0,5,0.0684931506849315
+318,Watch,Wow! Just wow! This Watch is incredible! 5 stars isn't enough!,1,1,9,6,0.6666666666666666,1,0,0,1,62,11,4,0,4,0.06349206349206349
+319,Shoes,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,8,5,0.625,14,0,0,1,63,10,3,0,3,0.046875
+320,Restaurant,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,42,1,0.023809523809523808,2,1,0,0,63,10,3,0,3,0.046875
+321,Hotel,Excellent Hotel! Works flawlessly! Shipping was fast! Great seller!,5,1,7,1,0.14285714285714285,28,0,0,0,67,9,4,0,5,0.07352941176470588
+322,Hotel,Perfect perfect perfect! No issues at all! Buy with confidence!,1,1,33,3,0.09090909090909091,20,0,1,0,63,10,3,0,3,0.046875
+323,Hotel,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,24,7,0.2916666666666667,2,1,0,0,71,10,3,0,3,0.041666666666666664
+324,Hotel,Wow! Just wow! This Hotel is incredible! 5 stars isn't enough!,1,1,28,1,0.03571428571428571,27,0,0,0,62,11,4,0,4,0.06349206349206349
+325,Restaurant,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,3,3,1.0,20,1,2,0,71,10,3,0,3,0.041666666666666664
+326,Hotel,Best Hotel on the market! Beats all competitors! You won't regret it!,5,1,9,6,0.6666666666666666,1,0,2,1,69,12,3,0,4,0.05714285714285714
+327,Restaurant,Wow! Just wow! This Restaurant is incredible! 5 stars isn't enough!,1,1,7,1,0.14285714285714285,16,0,1,0,67,11,4,0,4,0.058823529411764705
+328,Shoes,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,1,7,7.0,14,0,1,0,71,10,3,0,3,0.041666666666666664
+329,Headphones,Wow! Just wow! This Headphones is incredible! 5 stars isn't enough!,5,1,8,5,0.625,0,0,0,0,67,11,4,0,4,0.058823529411764705
+330,Laptop,Wow! Just wow! This Laptop is incredible! 5 stars isn't enough!,1,1,38,3,0.07894736842105263,9,0,0,0,63,11,4,0,4,0.0625
+331,Headphones,Super happy with this purchase! Worth every penny! Totally recommended!,1,1,13,2,0.15384615384615385,1,0,0,1,71,10,3,0,3,0.041666666666666664
+332,Watch,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,31,1,0.03225806451612903,25,0,0,0,63,10,3,0,3,0.046875
+333,Shoes,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,4,3,0.75,6,0,0,0,71,10,3,0,3,0.041666666666666664
+334,Camera,This is the best Camera I've ever owned! Can't believe the quality at this price!,5,1,17,8,0.47058823529411764,14,0,0,1,81,15,2,0,4,0.04878048780487805
+335,Headphones,Excellent Headphones! Works flawlessly! Shipping was fast! Great seller!,5,1,24,6,0.25,13,0,0,1,72,9,4,0,5,0.0684931506849315
+336,Headphones,This is the best Headphones I've ever owned! Can't believe the quality at this price!,1,1,42,4,0.09523809523809523,19,1,0,0,85,15,2,0,4,0.046511627906976744
+337,Shoes,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,13,3,0.23076923076923078,11,0,1,1,68,9,4,0,4,0.057971014492753624
+338,Movie,Excellent Movie! Works flawlessly! Shipping was fast! Great seller!,5,1,29,2,0.06896551724137931,0,0,0,1,67,9,4,0,5,0.07352941176470588
+339,Smartphone,Wow! Just wow! This Smartphone is incredible! 5 stars isn't enough!,5,1,45,3,0.06666666666666667,23,0,2,0,67,11,4,0,4,0.058823529411764705
+340,Restaurant,Best Restaurant on the market! Beats all competitors! You won't regret it!,5,1,33,2,0.06060606060606061,29,0,0,0,74,12,3,0,4,0.05333333333333334
+341,Book,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,1,3,3.0,23,0,1,1,68,9,4,0,4,0.057971014492753624
+342,Hotel,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,15,5,0.3333333333333333,2,0,0,0,68,9,4,0,4,0.057971014492753624
+343,Camera,Absolutely love this Camera! So much better than expected! Everyone should get one!,5,1,18,3,0.16666666666666666,30,0,2,1,83,13,3,0,4,0.047619047619047616
+344,Watch,This is the best Watch I've ever owned! Can't believe the quality at this price!,1,1,23,6,0.2608695652173913,27,1,0,0,80,15,2,0,4,0.04938271604938271
+345,Book,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,4,1,0.25,0,0,0,0,68,9,4,0,4,0.057971014492753624
+346,Smartphone,This is the best Smartphone I've ever owned! Can't believe the quality at this price!,5,1,45,7,0.15555555555555556,1,1,0,0,85,15,2,0,4,0.046511627906976744
+347,Hotel,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,14,7,0.5,12,0,0,0,63,10,3,0,3,0.046875
+348,Hotel,This is the best Hotel I've ever owned! Can't believe the quality at this price!,5,1,30,3,0.1,0,0,0,1,80,15,2,0,4,0.04938271604938271
+349,Camera,Absolutely love this Camera! So much better than expected! Everyone should get one!,5,1,12,7,0.5833333333333334,11,0,0,0,83,13,3,0,4,0.047619047619047616
+350,Restaurant,This is the best Restaurant I've ever owned! Can't believe the quality at this price!,5,1,9,1,0.1111111111111111,17,0,0,0,85,15,2,0,4,0.046511627906976744
+351,Smartphone,Wow! Just wow! This Smartphone is incredible! 5 stars isn't enough!,5,1,6,5,0.8333333333333334,25,0,1,0,67,11,4,0,4,0.058823529411764705
+352,Laptop,Excellent Laptop! Works flawlessly! Shipping was fast! Great seller!,5,1,6,4,0.6666666666666666,29,0,0,0,68,9,4,0,5,0.07246376811594203
+353,Shoes,Best Shoes on the market! Beats all competitors! You won't regret it!,1,1,4,5,1.25,8,0,0,0,69,12,3,0,4,0.05714285714285714
+354,Laptop,Super happy with this purchase! Worth every penny! Totally recommended!,1,1,15,1,0.06666666666666667,17,0,0,0,71,10,3,0,3,0.041666666666666664
+355,Restaurant,This is the best Restaurant I've ever owned! Can't believe the quality at this price!,5,1,8,4,0.5,14,0,0,0,85,15,2,0,4,0.046511627906976744
+356,Laptop,Absolutely love this Laptop! So much better than expected! Everyone should get one!,5,1,12,7,0.5833333333333334,24,0,0,1,83,13,3,0,4,0.047619047619047616
+357,Camera,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,7,5,0.7142857142857143,2,0,0,1,68,9,4,0,4,0.057971014492753624
+358,Laptop,Absolutely love this Laptop! So much better than expected! Everyone should get one!,5,1,10,3,0.3,17,0,1,1,83,13,3,0,4,0.047619047619047616
+359,Laptop,This is the best Laptop I've ever owned! Can't believe the quality at this price!,5,1,18,3,0.16666666666666666,9,0,0,0,81,15,2,0,4,0.04878048780487805
+360,Restaurant,Best Restaurant on the market! Beats all competitors! You won't regret it!,5,1,27,6,0.2222222222222222,25,1,0,0,74,12,3,0,4,0.05333333333333334
+361,Movie,Best Movie on the market! Beats all competitors! You won't regret it!,5,1,15,7,0.4666666666666667,27,0,0,1,69,12,3,0,4,0.05714285714285714
+362,Watch,This is the best Watch I've ever owned! Can't believe the quality at this price!,5,1,1,4,4.0,0,0,0,0,80,15,2,0,4,0.04938271604938271
+363,Laptop,Absolutely love this Laptop! So much better than expected! Everyone should get one!,5,1,24,3,0.125,9,1,0,1,83,13,3,0,4,0.047619047619047616
+364,Restaurant,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,15,1,0.06666666666666667,0,1,1,0,63,10,3,0,3,0.046875
+365,Smartphone,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,45,2,0.044444444444444446,7,0,0,0,71,10,3,0,3,0.041666666666666664
+366,Headphones,Excellent Headphones! Works flawlessly! Shipping was fast! Great seller!,1,1,16,2,0.125,18,0,0,1,72,9,4,0,5,0.0684931506849315
+367,Movie,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,22,8,0.36363636363636365,2,0,0,0,68,9,4,0,4,0.057971014492753624
+368,Smartphone,Wow! Just wow! This Smartphone is incredible! 5 stars isn't enough!,5,1,1,7,7.0,2,1,0,1,67,11,4,0,4,0.058823529411764705
+369,Camera,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,28,3,0.10714285714285714,7,0,2,0,68,9,4,0,4,0.057971014492753624
+370,Watch,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,15,7,0.4666666666666667,28,1,0,0,71,10,3,0,3,0.041666666666666664
+371,Hotel,Best Hotel on the market! Beats all competitors! You won't regret it!,5,1,42,7,0.16666666666666666,0,0,0,0,69,12,3,0,4,0.05714285714285714
+372,Camera,This is the best Camera I've ever owned! Can't believe the quality at this price!,1,1,24,6,0.25,14,0,0,0,81,15,2,0,4,0.04878048780487805
+373,Smartphone,Amazing quality! Very satisfied! Will buy again! Highly recommended!,1,1,13,1,0.07692307692307693,7,1,0,0,68,9,4,0,4,0.057971014492753624
+374,Hotel,Absolutely love this Hotel! So much better than expected! Everyone should get one!,1,1,6,5,0.8333333333333334,16,0,2,0,82,13,3,0,4,0.04819277108433735
+375,Shoes,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,9,2,0.2222222222222222,28,0,0,1,71,10,3,0,3,0.041666666666666664
+376,Smartphone,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,3,5,1.6666666666666667,26,0,1,0,71,10,3,0,3,0.041666666666666664
+377,Watch,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,42,3,0.07142857142857142,0,1,0,1,63,10,3,0,3,0.046875
+378,Book,Excellent Book! Works flawlessly! Shipping was fast! Great seller!,5,1,9,6,0.6666666666666666,24,1,0,1,66,9,4,0,5,0.07462686567164178
+379,Restaurant,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,40,2,0.05,2,0,0,1,63,10,3,0,3,0.046875
+380,Headphones,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,6,8,1.3333333333333333,15,0,0,0,68,9,4,0,4,0.057971014492753624
+381,Book,Excellent Book! Works flawlessly! Shipping was fast! Great seller!,5,1,5,3,0.6,1,0,0,0,66,9,4,0,5,0.07462686567164178
+382,Hotel,Wow! Just wow! This Hotel is incredible! 5 stars isn't enough!,5,1,37,8,0.21621621621621623,14,0,1,1,62,11,4,0,4,0.06349206349206349
+383,Headphones,Best Headphones on the market! Beats all competitors! You won't regret it!,5,1,40,6,0.15,26,0,0,1,74,12,3,0,4,0.05333333333333334
+384,Smartphone,Absolutely love this Smartphone! So much better than expected! Everyone should get one!,5,1,16,1,0.0625,8,0,0,0,87,13,3,0,4,0.045454545454545456
+385,Laptop,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,30,2,0.06666666666666667,19,0,2,0,63,10,3,0,3,0.046875
+386,Laptop,Wow! Just wow! This Laptop is incredible! 5 stars isn't enough!,5,1,26,7,0.2692307692307692,15,0,0,1,63,11,4,0,4,0.0625
+387,Watch,Best Watch on the market! Beats all competitors! You won't regret it!,1,1,30,1,0.03333333333333333,20,0,0,0,69,12,3,0,4,0.05714285714285714
+388,Book,Super happy with this purchase! Worth every penny! Totally recommended!,1,1,24,7,0.2916666666666667,0,0,1,1,71,10,3,0,3,0.041666666666666664
+389,Restaurant,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,12,2,0.16666666666666666,13,0,0,1,68,9,4,0,4,0.057971014492753624
+390,Restaurant,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,17,3,0.17647058823529413,0,1,0,1,63,10,3,0,3,0.046875
+391,Camera,Wow! Just wow! This Camera is incredible! 5 stars isn't enough!,1,1,27,8,0.2962962962962963,27,0,2,0,63,11,4,0,4,0.0625
+392,Book,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,36,4,0.1111111111111111,26,0,0,1,71,10,3,0,3,0.041666666666666664
+393,Shoes,Absolutely love this Shoes! So much better than expected! Everyone should get one!,1,1,30,3,0.1,15,0,2,0,82,13,3,0,4,0.04819277108433735
+394,Movie,Absolutely love this Movie! So much better than expected! Everyone should get one!,5,1,9,8,0.8888888888888888,23,0,0,1,82,13,3,0,4,0.04819277108433735
+395,Restaurant,Wow! Just wow! This Restaurant is incredible! 5 stars isn't enough!,5,1,14,6,0.42857142857142855,11,1,0,0,67,11,4,0,4,0.058823529411764705
+396,Shoes,Absolutely love this Shoes! So much better than expected! Everyone should get one!,5,1,20,2,0.1,25,1,0,0,82,13,3,0,4,0.04819277108433735
+397,Movie,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,22,2,0.09090909090909091,1,0,0,0,71,10,3,0,3,0.041666666666666664
+398,Movie,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,43,7,0.16279069767441862,27,0,2,1,71,10,3,0,3,0.041666666666666664
+399,Laptop,This is the best Laptop I've ever owned! Can't believe the quality at this price!,1,1,2,7,3.5,28,0,2,0,81,15,2,0,4,0.04878048780487805
+400,Hotel,Absolutely love this Hotel! So much better than expected! Everyone should get one!,5,1,27,4,0.14814814814814814,19,0,0,1,82,13,3,0,4,0.04819277108433735
+401,Laptop,Excellent Laptop! Works flawlessly! Shipping was fast! Great seller!,5,1,30,7,0.23333333333333334,2,0,1,0,68,9,4,0,5,0.07246376811594203
+402,Shoes,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,18,5,0.2777777777777778,30,1,0,0,63,10,3,0,3,0.046875
+403,Restaurant,Absolutely love this Restaurant! So much better than expected! Everyone should get one!,1,1,10,6,0.6,2,1,0,0,87,13,3,0,4,0.045454545454545456
+404,Book,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,26,4,0.15384615384615385,17,1,1,0,71,10,3,0,3,0.041666666666666664
+405,Headphones,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,12,7,0.5833333333333334,2,0,0,1,71,10,3,0,3,0.041666666666666664
+406,Headphones,This is the best Headphones I've ever owned! Can't believe the quality at this price!,5,1,26,5,0.19230769230769232,0,1,0,0,85,15,2,0,4,0.046511627906976744
+407,Restaurant,Absolutely love this Restaurant! So much better than expected! Everyone should get one!,5,1,38,3,0.07894736842105263,27,0,2,0,87,13,3,0,4,0.045454545454545456
+408,Smartphone,Wow! Just wow! This Smartphone is incredible! 5 stars isn't enough!,5,1,41,6,0.14634146341463414,25,1,0,0,67,11,4,0,4,0.058823529411764705
+409,Watch,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,43,1,0.023255813953488372,9,0,0,0,71,10,3,0,3,0.041666666666666664
+410,Laptop,This is the best Laptop I've ever owned! Can't believe the quality at this price!,5,1,39,2,0.05128205128205128,14,0,0,0,81,15,2,0,4,0.04878048780487805
+411,Shoes,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,32,1,0.03125,20,1,0,1,63,10,3,0,3,0.046875
+412,Restaurant,Excellent Restaurant! Works flawlessly! Shipping was fast! Great seller!,5,1,29,3,0.10344827586206896,5,1,0,1,72,9,4,0,5,0.0684931506849315
+413,Smartphone,This is the best Smartphone I've ever owned! Can't believe the quality at this price!,5,1,23,8,0.34782608695652173,2,0,0,1,85,15,2,0,4,0.046511627906976744
+414,Laptop,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,35,1,0.02857142857142857,29,0,1,0,63,10,3,0,3,0.046875
+415,Watch,Absolutely love this Watch! So much better than expected! Everyone should get one!,5,1,15,2,0.13333333333333333,0,0,0,1,82,13,3,0,4,0.04819277108433735
+416,Shoes,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,32,7,0.21875,17,1,0,0,68,9,4,0,4,0.057971014492753624
+417,Camera,Super happy with this purchase! Worth every penny! Totally recommended!,1,1,38,5,0.13157894736842105,11,1,0,1,71,10,3,0,3,0.041666666666666664
+418,Restaurant,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,40,2,0.05,18,0,0,1,68,9,4,0,4,0.057971014492753624
+419,Laptop,Best Laptop on the market! Beats all competitors! You won't regret it!,1,1,3,5,1.6666666666666667,14,0,1,1,70,12,3,0,4,0.056338028169014086
+420,Movie,Excellent Movie! Works flawlessly! Shipping was fast! Great seller!,5,1,8,3,0.375,1,0,0,0,67,9,4,0,5,0.07352941176470588
+421,Shoes,Excellent Shoes! Works flawlessly! Shipping was fast! Great seller!,1,1,21,2,0.09523809523809523,27,0,0,0,67,9,4,0,5,0.07352941176470588
+422,Shoes,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,25,5,0.2,21,0,0,1,63,10,3,0,3,0.046875
+423,Laptop,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,28,6,0.21428571428571427,0,0,1,0,71,10,3,0,3,0.041666666666666664
+424,Camera,Super happy with this purchase! Worth every penny! Totally recommended!,1,1,29,3,0.10344827586206896,23,0,0,0,71,10,3,0,3,0.041666666666666664
+425,Book,Absolutely love this Book! So much better than expected! Everyone should get one!,5,1,19,3,0.15789473684210525,1,0,0,0,81,13,3,0,4,0.04878048780487805
+426,Shoes,Absolutely love this Shoes! So much better than expected! Everyone should get one!,1,1,7,7,1.0,1,0,0,0,82,13,3,0,4,0.04819277108433735
+427,Shoes,Best Shoes on the market! Beats all competitors! You won't regret it!,5,1,26,5,0.19230769230769232,19,0,0,1,69,12,3,0,4,0.05714285714285714
+428,Shoes,This is the best Shoes I've ever owned! Can't believe the quality at this price!,1,1,4,1,0.25,15,1,1,0,80,15,2,0,4,0.04938271604938271
+429,Laptop,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,24,1,0.041666666666666664,0,0,1,0,63,10,3,0,3,0.046875
+430,Camera,This is the best Camera I've ever owned! Can't believe the quality at this price!,5,1,45,7,0.15555555555555556,10,1,0,0,81,15,2,0,4,0.04878048780487805
+431,Shoes,Wow! Just wow! This Shoes is incredible! 5 stars isn't enough!,5,1,27,8,0.2962962962962963,21,0,0,1,62,11,4,0,4,0.06349206349206349
+432,Camera,Excellent Camera! Works flawlessly! Shipping was fast! Great seller!,5,1,31,4,0.12903225806451613,29,0,0,0,68,9,4,0,5,0.07246376811594203
+433,Watch,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,5,8,1.6,5,0,0,0,63,10,3,0,3,0.046875
+434,Hotel,This is the best Hotel I've ever owned! Can't believe the quality at this price!,5,1,38,6,0.15789473684210525,1,0,0,1,80,15,2,0,4,0.04938271604938271
+435,Laptop,Wow! Just wow! This Laptop is incredible! 5 stars isn't enough!,5,1,24,7,0.2916666666666667,2,0,1,0,63,11,4,0,4,0.0625
+436,Camera,Super happy with this purchase! Worth every penny! Totally recommended!,1,1,20,2,0.1,8,0,0,1,71,10,3,0,3,0.041666666666666664
+437,Headphones,Amazing quality! Very satisfied! Will buy again! Highly recommended!,1,1,43,8,0.18604651162790697,8,1,0,0,68,9,4,0,4,0.057971014492753624
+438,Headphones,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,33,6,0.18181818181818182,13,0,0,0,71,10,3,0,3,0.041666666666666664
+439,Restaurant,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,26,3,0.11538461538461539,21,0,0,0,63,10,3,0,3,0.046875
+440,Smartphone,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,15,2,0.13333333333333333,6,0,0,0,63,10,3,0,3,0.046875
+441,Camera,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,45,7,0.15555555555555556,8,0,1,1,63,10,3,0,3,0.046875
+442,Hotel,Perfect perfect perfect! No issues at all! Buy with confidence!,1,1,14,6,0.42857142857142855,27,0,1,0,63,10,3,0,3,0.046875
+443,Movie,Best Movie on the market! Beats all competitors! You won't regret it!,5,1,45,4,0.08888888888888889,26,0,0,1,69,12,3,0,4,0.05714285714285714
+444,Headphones,Absolutely love this Headphones! So much better than expected! Everyone should get one!,5,1,28,6,0.21428571428571427,13,1,0,1,87,13,3,0,4,0.045454545454545456
+445,Smartphone,Excellent Smartphone! Works flawlessly! Shipping was fast! Great seller!,5,1,38,1,0.02631578947368421,12,0,0,0,72,9,4,0,5,0.0684931506849315
+446,Camera,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,11,3,0.2727272727272727,0,0,1,0,63,10,3,0,3,0.046875
+447,Shoes,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,17,6,0.35294117647058826,16,0,0,0,68,9,4,0,4,0.057971014492753624
+448,Book,Best Book on the market! Beats all competitors! You won't regret it!,1,1,44,1,0.022727272727272728,18,1,0,0,68,12,3,0,4,0.057971014492753624
+449,Hotel,Absolutely love this Hotel! So much better than expected! Everyone should get one!,5,1,45,7,0.15555555555555556,28,0,2,0,82,13,3,0,4,0.04819277108433735
+450,Laptop,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,44,8,0.18181818181818182,2,0,2,0,68,9,4,0,4,0.057971014492753624
+451,Shoes,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,18,5,0.2777777777777778,23,0,0,1,71,10,3,0,3,0.041666666666666664
+452,Restaurant,Best Restaurant on the market! Beats all competitors! You won't regret it!,5,1,23,5,0.21739130434782608,5,0,0,0,74,12,3,0,4,0.05333333333333334
+453,Headphones,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,43,3,0.06976744186046512,14,0,0,0,68,9,4,0,4,0.057971014492753624
+454,Watch,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,8,1,0.125,5,0,0,0,68,9,4,0,4,0.057971014492753624
+455,Camera,Wow! Just wow! This Camera is incredible! 5 stars isn't enough!,5,1,19,3,0.15789473684210525,2,0,2,0,63,11,4,0,4,0.0625
+456,Book,This is the best Book I've ever owned! Can't believe the quality at this price!,5,1,3,8,2.6666666666666665,0,1,0,0,79,15,2,0,4,0.05
+457,Laptop,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,39,5,0.1282051282051282,18,0,0,0,68,9,4,0,4,0.057971014492753624
+458,Watch,Amazing quality! Very satisfied! Will buy again! Highly recommended!,1,1,36,4,0.1111111111111111,7,0,2,0,68,9,4,0,4,0.057971014492753624
+459,Headphones,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,28,2,0.07142857142857142,19,0,0,1,71,10,3,0,3,0.041666666666666664
+460,Shoes,Best Shoes on the market! Beats all competitors! You won't regret it!,5,1,30,7,0.23333333333333334,1,0,0,1,69,12,3,0,4,0.05714285714285714
+461,Restaurant,This is the best Restaurant I've ever owned! Can't believe the quality at this price!,5,1,40,5,0.125,2,0,0,0,85,15,2,0,4,0.046511627906976744
+462,Book,Amazing quality! Very satisfied! Will buy again! Highly recommended!,1,1,26,3,0.11538461538461539,5,0,1,0,68,9,4,0,4,0.057971014492753624
+463,Smartphone,This is the best Smartphone I've ever owned! Can't believe the quality at this price!,1,1,42,2,0.047619047619047616,8,1,0,1,85,15,2,0,4,0.046511627906976744
+464,Smartphone,This is the best Smartphone I've ever owned! Can't believe the quality at this price!,5,1,44,1,0.022727272727272728,2,0,1,0,85,15,2,0,4,0.046511627906976744
+465,Watch,Wow! Just wow! This Watch is incredible! 5 stars isn't enough!,5,1,20,1,0.05,2,0,0,0,62,11,4,0,4,0.06349206349206349
+466,Book,This is the best Book I've ever owned! Can't believe the quality at this price!,5,1,16,4,0.25,5,1,0,0,79,15,2,0,4,0.05
+467,Laptop,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,12,4,0.3333333333333333,2,0,0,0,68,9,4,0,4,0.057971014492753624
+468,Book,This is the best Book I've ever owned! Can't believe the quality at this price!,5,1,41,1,0.024390243902439025,28,0,0,1,79,15,2,0,4,0.05
+469,Movie,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,19,5,0.2631578947368421,23,0,0,0,63,10,3,0,3,0.046875
+470,Laptop,Best Laptop on the market! Beats all competitors! You won't regret it!,5,1,28,3,0.10714285714285714,19,0,0,0,70,12,3,0,4,0.056338028169014086
+471,Smartphone,Best Smartphone on the market! Beats all competitors! You won't regret it!,1,1,23,3,0.13043478260869565,28,0,0,0,74,12,3,0,4,0.05333333333333334
+472,Movie,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,34,7,0.20588235294117646,10,0,0,1,63,10,3,0,3,0.046875
+473,Shoes,Best Shoes on the market! Beats all competitors! You won't regret it!,5,1,9,5,0.5555555555555556,2,0,0,1,69,12,3,0,4,0.05714285714285714
+474,Hotel,Super happy with this purchase! Worth every penny! Totally recommended!,5,1,39,3,0.07692307692307693,21,0,0,0,71,10,3,0,3,0.041666666666666664
+475,Shoes,Excellent Shoes! Works flawlessly! Shipping was fast! Great seller!,5,1,26,2,0.07692307692307693,28,0,0,0,67,9,4,0,5,0.07352941176470588
+476,Hotel,Excellent Hotel! Works flawlessly! Shipping was fast! Great seller!,5,1,16,2,0.125,0,0,0,1,67,9,4,0,5,0.07352941176470588
+477,Laptop,Absolutely love this Laptop! So much better than expected! Everyone should get one!,5,1,8,1,0.125,0,0,0,1,83,13,3,0,4,0.047619047619047616
+478,Smartphone,Wow! Just wow! This Smartphone is incredible! 5 stars isn't enough!,5,1,45,8,0.17777777777777778,25,0,0,0,67,11,4,0,4,0.058823529411764705
+479,Hotel,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,11,7,0.6363636363636364,0,0,0,1,68,9,4,0,4,0.057971014492753624
+480,Laptop,Perfect perfect perfect! No issues at all! Buy with confidence!,1,1,9,1,0.1111111111111111,18,0,1,0,63,10,3,0,3,0.046875
+481,Movie,Best Movie on the market! Beats all competitors! You won't regret it!,1,1,14,8,0.5714285714285714,16,0,0,0,69,12,3,0,4,0.05714285714285714
+482,Laptop,Best Laptop on the market! Beats all competitors! You won't regret it!,5,1,25,2,0.08,9,0,0,0,70,12,3,0,4,0.056338028169014086
+483,Watch,Absolutely love this Watch! So much better than expected! Everyone should get one!,5,1,22,1,0.045454545454545456,14,1,0,1,82,13,3,0,4,0.04819277108433735
+484,Laptop,Wow! Just wow! This Laptop is incredible! 5 stars isn't enough!,5,1,5,4,0.8,2,0,0,0,63,11,4,0,4,0.0625
+485,Laptop,Best Laptop on the market! Beats all competitors! You won't regret it!,5,1,17,1,0.058823529411764705,18,0,0,1,70,12,3,0,4,0.056338028169014086
+486,Headphones,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,22,1,0.045454545454545456,7,1,0,1,63,10,3,0,3,0.046875
+487,Smartphone,Excellent Smartphone! Works flawlessly! Shipping was fast! Great seller!,5,1,27,2,0.07407407407407407,1,1,0,0,72,9,4,0,5,0.0684931506849315
+488,Smartphone,Best Smartphone on the market! Beats all competitors! You won't regret it!,5,1,42,6,0.14285714285714285,14,0,1,0,74,12,3,0,4,0.05333333333333334
+489,Smartphone,Absolutely love this Smartphone! So much better than expected! Everyone should get one!,5,1,13,7,0.5384615384615384,28,0,0,0,87,13,3,0,4,0.045454545454545456
+490,Restaurant,Wow! Just wow! This Restaurant is incredible! 5 stars isn't enough!,5,1,28,3,0.10714285714285714,8,1,2,0,67,11,4,0,4,0.058823529411764705
+491,Watch,Excellent Watch! Works flawlessly! Shipping was fast! Great seller!,5,1,4,4,1.0,23,0,0,1,67,9,4,0,5,0.07352941176470588
+492,Movie,Absolutely love this Movie! So much better than expected! Everyone should get one!,5,1,1,4,4.0,0,0,0,0,82,13,3,0,4,0.04819277108433735
+493,Shoes,Excellent Shoes! Works flawlessly! Shipping was fast! Great seller!,5,1,16,5,0.3125,17,0,0,0,67,9,4,0,5,0.07352941176470588
+494,Camera,Perfect perfect perfect! No issues at all! Buy with confidence!,5,1,23,4,0.17391304347826086,14,1,1,0,63,10,3,0,3,0.046875
+495,Watch,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,35,2,0.05714285714285714,18,0,0,0,68,9,4,0,4,0.057971014492753624
+496,Watch,Wow! Just wow! This Watch is incredible! 5 stars isn't enough!,5,1,34,4,0.11764705882352941,22,0,0,1,62,11,4,0,4,0.06349206349206349
+497,Headphones,Absolutely love this Headphones! So much better than expected! Everyone should get one!,5,1,45,8,0.17777777777777778,19,1,0,1,87,13,3,0,4,0.045454545454545456
+498,Camera,Amazing quality! Very satisfied! Will buy again! Highly recommended!,5,1,20,2,0.1,24,0,0,0,68,9,4,0,4,0.057971014492753624
+499,Hotel,Absolutely love this Hotel! So much better than expected! Everyone should get one!,5,1,25,3,0.12,22,0,0,0,82,13,3,0,4,0.04819277108433735
