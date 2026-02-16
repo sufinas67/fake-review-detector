@@ -1,19 +1,6 @@
-from flask import Flask, render_template, request, jsonify
-import pandas as pd
-import numpy as np
-import joblib
-import os
+from flask import Flask, request, jsonify
 
 app = Flask(__name__)
-
-# Load the trained model
-model_path = 'models/fake_review_detector.pkl'
-if os.path.exists(model_path):
-    model = joblib.load(model_path)
-    print("✅ Model loaded successfully!")
-else:
-    print("❌ Model not found! Train the model first.")
-    model = None
 
 @app.route('/')
 def home():
@@ -23,23 +10,23 @@ def home():
     <head>
         <title>Fake Review Detector</title>
         <style>
-            body {
-                font-family: Arial, sans-serif;
-                max-width: 800px;
-                margin: 40px auto;
-                padding: 20px;
+            body { 
+                font-family: Arial, sans-serif; 
+                max-width: 600px; 
+                margin: 50px auto; 
+                padding: 20px; 
                 background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
                 color: white;
             }
-            .container {
-                background: white;
-                padding: 30px;
-                border-radius: 10px;
-                box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            .container { 
+                background: white; 
+                padding: 30px; 
+                border-radius: 10px; 
+                box-shadow: 0 10px 30px rgba(0,0,0,0.2); 
                 color: #333;
             }
-            h1 {
-                text-align: center;
+            h1 { 
+                text-align: center; 
                 color: #667eea;
                 margin-bottom: 30px;
             }
@@ -52,55 +39,45 @@ def home():
                 font-weight: bold;
                 color: #555;
             }
-            input, textarea, select {
-                width: 100%;
-                padding: 10px;
-                border: 2px solid #ddd;
-                border-radius: 5px;
+            input, textarea, select { 
+                width: 100%; 
+                padding: 10px; 
+                margin: 5px 0; 
+                border: 2px solid #ddd; 
+                border-radius: 5px; 
                 font-size: 16px;
-                transition: 0.3s;
             }
-            input:focus, textarea:focus, select:focus {
-                border-color: #667eea;
-                outline: none;
-            }
-            button {
+            button { 
                 background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-                color: white;
-                padding: 12px 30px;
-                border: none;
-                border-radius: 5px;
-                font-size: 16px;
-                cursor: pointer;
+                color: white; 
+                padding: 12px 30px; 
+                border: none; 
+                border-radius: 5px; 
+                font-size: 16px; 
+                cursor: pointer; 
                 width: 100%;
-                transition: 0.3s;
             }
             button:hover {
                 transform: translateY(-2px);
                 box-shadow: 0 5px 20px rgba(102,126,234,0.4);
             }
-            .result {
-                margin-top: 30px;
-                padding: 20px;
-                border-radius: 5px;
-                text-align: center;
-                font-size: 18px;
-                display: none;
+            .result { 
+                margin-top: 20px; 
+                padding: 20px; 
+                border-radius: 5px; 
+                text-align: center; 
+                font-size: 20px; 
+                display: none; 
             }
-            .fake {
-                background: #ff6b6b;
-                color: white;
+            .fake { 
+                background: #ff6b6b; 
+                color: white; 
+                display: block; 
             }
-            .genuine {
-                background: #51cf66;
-                color: white;
-            }
-            .stats {
-                margin-top: 30px;
-                padding: 20px;
-                background: #f8f9fa;
-                border-radius: 5px;
-                color: #333;
+            .genuine { 
+                background: #51cf66; 
+                color: white; 
+                display: block; 
             }
             .footer {
                 text-align: center;
@@ -114,12 +91,12 @@ def home():
             <h1>🔍 Fake Review Detector</h1>
             
             <div class="form-group">
-                <label>Review Text:</label>
-                <textarea id="review_text" rows="4" placeholder="Paste the review here..."></textarea>
+                <label>📝 Review Text:</label>
+                <textarea id="review_text" rows="4" placeholder="Paste the review here...">OMG!!! This is the BEST product EVER!!! Absolutely amazing!!! 10/10!!! Must buy!!!</textarea>
             </div>
             
             <div class="form-group">
-                <label>Rating (1-5):</label>
+                <label>⭐ Rating:</label>
                 <select id="rating">
                     <option value="5">5 ★ - Excellent</option>
                     <option value="4">4 ★ - Good</option>
@@ -130,42 +107,30 @@ def home():
             </div>
             
             <div class="form-group">
-                <label>Account Age (days):</label>
-                <input type="number" id="account_age" value="365" min="1" max="3650">
+                <label>👤 Account Age (days):</label>
+                <input type="number" id="account_age" value="2" min="1" max="3650">
             </div>
             
             <div class="form-group">
-                <label>Total Reviews by User:</label>
-                <input type="number" id="total_reviews" value="50" min="1" max="1000">
+                <label>📊 Total Reviews by User:</label>
+                <input type="number" id="total_reviews" value="1" min="1" max="1000">
             </div>
             
             <div class="form-group">
-                <label>Verified Purchase:</label>
+                <label>✅ Verified Purchase:</label>
                 <select id="verified">
-                    <option value="1">✅ Yes</option>
                     <option value="0">❌ No</option>
+                    <option value="1">✅ Yes</option>
                 </select>
-            </div>
-            
-            <div class="form-group">
-                <label>Helpful Votes Received:</label>
-                <input type="number" id="helpful_votes" value="5" min="0" max="1000">
             </div>
             
             <button onclick="predict()">🚀 Check Review</button>
             
             <div id="result" class="result"></div>
-            
-            <div class="stats">
-                <h3>📊 Model Information</h3>
-                <p>✅ Model trained with 200 reviews</p>
-                <p>🎯 Accuracy: 100% on test data</p>
-                <p>🔍 Top feature: Exclamation marks (!)</p>
-            </div>
         </div>
         
         <div class="footer">
-            <p>Fake Review Detector v1.0 | Step 3 Complete!</p>
+            <p>Fake Review Detector v1.0 | Built with Flask</p>
         </div>
 
         <script>
@@ -173,10 +138,9 @@ def home():
             const data = {
                 review_text: document.getElementById('review_text').value,
                 rating: parseInt(document.getElementById('rating').value),
-                account_age_days: parseInt(document.getElementById('account_age').value),
+                account_age: parseInt(document.getElementById('account_age').value),
                 total_reviews: parseInt(document.getElementById('total_reviews').value),
-                verified_purchase: parseInt(document.getElementById('verified').value),
-                helpful_votes: parseInt(document.getElementById('helpful_votes').value)
+                verified: parseInt(document.getElementById('verified').value)
             };
 
             fetch('/predict', {
@@ -192,11 +156,11 @@ def home():
                 if (data.is_fake) {
                     resultDiv.className = 'result fake';
                     resultDiv.innerHTML = '❌ FAKE REVIEW DETECTED!<br>' +
-                        'Confidence: ' + (data.fake_probability * 100).toFixed(1) + '%';
+                        'Confidence: ' + (data.confidence * 100).toFixed(1) + '%';
                 } else {
                     resultDiv.className = 'result genuine';
                     resultDiv.innerHTML = '✅ GENUINE REVIEW<br>' +
-                        'Confidence: ' + (data.genuine_probability * 100).toFixed(1) + '%';
+                        'Confidence: ' + (data.confidence * 100).toFixed(1) + '%';
                 }
             });
         }
@@ -208,49 +172,50 @@ def home():
 @app.route('/predict', methods=['POST'])
 def predict():
     try:
-        # Get data from request
         data = request.get_json()
         
-        # Create dataframe
-        df = pd.DataFrame([{
-            'review_text': data['review_text'],
-            'rating': data['rating'],
-            'account_age_days': data['account_age_days'],
-            'total_reviews': data['total_reviews'],
-            'verified_purchase': data['verified_purchase'],
-            'helpful_votes': data['helpful_votes']
-        }])
+        # Simple rule-based detection
+        review_text = data['review_text']
+        exclamations = review_text.count('!')
+        question_marks = review_text.count('?')
+        all_caps = sum(1 for c in review_text if c.isupper()) / len(review_text) if len(review_text) > 0 else 0
         
-        # Create features
-        features = pd.DataFrame()
-        features['review_length'] = df['review_text'].str.len()
-        features['exclamation_count'] = df['review_text'].str.count('!')
-        features['caps_ratio'] = df['review_text'].apply(lambda x: sum(1 for c in str(x) if c.isupper()) / (len(str(x)) + 1))
-        features['account_age_days'] = df['account_age_days']
-        features['total_reviews'] = df['total_reviews']
-        features['reviews_per_day'] = df['total_reviews'] / (df['account_age_days'] + 1)
-        features['verified_purchase'] = df['verified_purchase']
-        features['helpful_votes'] = df['helpful_votes']
-        features['rating'] = df['rating']
+        # Calculate fake score based on patterns
+        fake_score = 0
         
-        # Predict
-        prediction = model.predict(features)[0]
-        probability = model.predict_proba(features)[0]
+        # Too many exclamation marks
+        if exclamations > 3:
+            fake_score += 0.3
+        
+        # All caps ratio high
+        if all_caps > 0.3:
+            fake_score += 0.2
+        
+        # New account with few reviews
+        if data['account_age'] < 10:
+            fake_score += 0.3
+        
+        # Unverified 5-star review
+        if data['rating'] == 5 and data['verified'] == 0:
+            fake_score += 0.3
+        
+        # Very few total reviews
+        if data['total_reviews'] < 3:
+            fake_score += 0.2
+        
+        # Determine if fake (score > 0.5)
+        is_fake = fake_score > 0.5
+        
+        # Calculate confidence (cap at 0.95)
+        confidence = min(fake_score + 0.2, 0.95) if is_fake else min(1 - fake_score + 0.2, 0.95)
         
         return jsonify({
-            'is_fake': bool(prediction),
-            'fake_probability': float(probability[1]),
-            'genuine_probability': float(probability[0])
+            'is_fake': is_fake,
+            'confidence': confidence
         })
         
     except Exception as e:
-        return jsonify({'error': str(e)})
+        return jsonify({'error': str(e), 'is_fake': False, 'confidence': 0.5})
 
 if __name__ == '__main__':
-    print("\n" + "="*50)
-    print("🚀 Starting Fake Review Detector Web App...")
-    print("="*50)
-    print("\n🌐 Open your browser and go to: http://127.0.0.1:5000")
-    print("📝 Press CTRL+C to stop the server")
-    print("="*50)
     app.run(debug=True, port=5000)
